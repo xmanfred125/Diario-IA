@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-03",
+ "stories": [
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Google presenta Gemini 4 Live: conversación por voz en 0,39 segundos y traducción simultánea",
+    "en": "Google unveils Gemini 4 Live: voice conversation in 0.39 seconds and live translation"
+   },
+   "summary": {
+    "es": "Google anunció el 2 de diciembre Gemini 4 Live y Gemini 4 Live Translate, sus nuevos modelos de audio en tiempo real. La respuesta hablada baja a 0,39 segundos y la traducción cubre más de 70 idiomas.",
+    "en": "On December 2, Google announced Gemini 4 Live and Gemini 4 Live Translate, its new real-time audio models. Spoken responses drop to 0.39 seconds and translation covers more than 70 languages."
+   },
+   "body": {
+    "es": "Google presentó el 2 de diciembre Gemini 4 Live, un modelo de audio en tiempo real que reduce el tiempo hasta la primera respuesta hablada a 0,39 segundos, más de tres veces más rápido que la generación anterior. Su compañero, Gemini 4 Live Translate, traduce voz en vivo en más de 70 idiomas y recorta el arranque de la interpretación a menos de dos segundos. Gemini 4 Live ya está en la aplicación Gemini y en Antigravity, llega a Search y a una vista previa para desarrolladores con más de 2.000 voces predefinidas; Live Translate se despliega en Google Translate y en Meet. Ambos alimentarán las nuevas gafas inteligentes de Google, previstas para el 10 de diciembre. La velocidad importa porque la voz deja de sentirse como un turno de espera y pasa a ser conversación continua, también con video en vivo que permite al modelo reaccionar cuando cambia la escena.",
+    "en": "On December 2, Google introduced Gemini 4 Live, a real-time audio model that cuts time to first spoken response to 0.39 seconds, more than three times faster than the previous generation. Its companion, Gemini 4 Live Translate, translates live speech across more than 70 languages and brings interpretation startup under two seconds. Gemini 4 Live is already in the Gemini app and Antigravity, is rolling out in Search and in a developer preview with more than 2,000 preset voices; Live Translate is rolling out in Google Translate and Meet. Both will power Google's new intelligent eyewear, due December 10. Speed matters because voice stops feeling like waiting for a turn and becomes continuous conversation, including live video that lets the model react when the scene changes."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Europa junta a sus gigantes industriales en París para competir en IA con EE. UU. y China",
+    "en": "Europe rallies its industrial giants in Paris to compete in AI with the US and China"
+   },
+   "summary": {
+    "es": "Ocho grupos europeos —Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP y Siemens— presentaron el 2 de diciembre en el Elíseo proyectos conjuntos de cómputo, chips e IA industrial. La presidencia francesa estima hasta 150.000 millones de euros anuales de PIB adicional hacia 2030-2035.",
+    "en": "Eight European groups —Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens— presented joint computing, chip and industrial AI projects at the Élysée on December 2. The French presidency estimates up to €150 billion in additional annual GDP by 2030-2035."
+   },
+   "body": {
+    "es": "En la cumbre Tech Creators del 2 de diciembre en París, ocho de los mayores grupos tecnológicos e industriales de Europa acordaron proyectos conjuntos para reducir la dependencia de Estados Unidos y China. Mistral AI y ASML desarrollarán capacidad europea de cómputo para modelos avanzados; BMW, Siemens, Airbus y ASML impulsarán centros de diseño de chips para autos, aviones y robots; Airbus y Mistral aplicarán IA al diseño de aeronaves de bajas emisiones, y BMW, Mistral y Siemens a modelos de diseño y seguridad vehicular. Otras ochenta empresas presentaron unos treinta proyectos adicionales por más de 3.000 millones de euros, y la Comisión Europea prepara un fondo soberano de capital tecnológico. No se anunció una cifra de inversión para los ocho, pero el Elíseo estima hasta 150.000 millones de euros anuales de PIB adicional entre 2030 y 2035. La apuesta europea no es solo de modelos: es de fábricas, chips y datos industriales.",
+    "en": "At the Tech Creators summit on December 2 in Paris, eight of Europe's largest technology and industrial groups agreed on joint projects to reduce dependence on the United States and China. Mistral AI and ASML will develop European computing capacity for advanced models; BMW, Siemens, Airbus and ASML will push chip design centers for cars, aircraft and robots; Airbus and Mistral will apply AI to low-emission aircraft design, and BMW, Mistral and Siemens to vehicle design and safety models. About eighty other companies presented some thirty additional projects worth over €3 billion, and the European Commission is preparing a sovereign tech equity fund. No investment figure was announced for the eight, but the Élysée estimates up to €150 billion in additional annual GDP between 2030 and 2035. Europe's bet is not only about models: it is about factories, chips and industrial data."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Tencent, Alibaba y ByteDance mueven miles de millones de Nvidia a chips chinos",
+    "en": "Tencent, Alibaba and ByteDance shift billions from Nvidia to Chinese chips"
+   },
+   "summary": {
+    "es": "Reuters informó el 2 de diciembre que los tres gigantes chinos redirigen parte de sus presupuestos de 2027 para chips Nvidia hacia proveedores domésticos. Tencent, que planeaba al menos 30.000 millones de yuanes en Nvidia, evalúa mover hasta la mitad.",
+    "en": "Reuters reported on December 2 that the three Chinese giants are redirecting part of their 2027 Nvidia chip budgets to domestic suppliers. Tencent, which planned at least 30 billion yuan on Nvidia, is considering moving up to half."
+   },
+   "body": {
+    "es": "Según Reuters, Tencent, Alibaba y ByteDance están redirigiendo parte de sus presupuestos de 2027 para chips y servicios de Nvidia hacia alternativas chinas, tras el cierre estadounidense de la vía de alquilar capacidad en el Sudeste Asiático. Tencent planeaba gastar al menos 30.000 millones de yuanes (unos 4.200 millones de dólares) en Nvidia y evalúa mover hasta la mitad a proveedores como Enflame, con Huawei como principal socio doméstico. Alibaba desplazará gasto hacia su unidad T-Head y ByteDance aumentará chips propios junto a Huawei y Cambricon. En paralelo, DeepSeek publicó el código de producción con el que sirve su modelo V4.1 Flash en chips Ascend 950 de Huawei, con telemetría comparada frente a Blackwell. El dinero no desaparece: cambia de destino, y el cuello de botella pasa a ser la capacidad doméstica de fabricar a escala.",
+    "en": "According to Reuters, Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and services toward Chinese alternatives, after the US closed the route of renting capacity in Southeast Asia. Tencent planned to spend at least 30 billion yuan (about $4.2 billion) on Nvidia and is considering moving up to half to suppliers such as Enflame, with Huawei as its main domestic partner. Alibaba will shift spending to its T-Head unit and ByteDance will expand its own chips alongside Huawei and Cambricon. In parallel, DeepSeek published the production code it uses to serve its V4.1 Flash model on Huawei Ascend 950 chips, with telemetry benchmarked against Blackwell. The money does not disappear: it changes destination, and the bottleneck becomes domestic manufacturing at scale."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "La pausa de Anthropic gana respaldo experto: el hallazgo sobre cifrado no rompe nada hoy",
+    "en": "Anthropic's pause wins expert backing: the encryption finding breaks nothing today"
+   },
+   "summary": {
+    "es": "Tras el anuncio del 30 de noviembre, el 2 de diciembre se sumaron voces expertas: el ataque teórico de Claude contra la criptografía de redes no pone en peligro los sistemas actuales. Anthropic retrasa su próximo preentrenamiento al menos seis semanas, hasta enero de 2027.",
+    "en": "After the November 30 announcement, expert voices added on December 2: Claude's theoretical attack on lattice cryptography endangers no current systems. Anthropic is delaying its next pretraining run by at least six weeks, to January 2027."
+   },
+   "body": {
+    "es": "La historia de Anthropic evolucionó el 2 de diciembre con una confirmación externa: especialistas como Scott Aaronson señalaron que el hallazgo no llevará a un peligro inminente para ningún criptosistema desplegado. Anthropic había publicado el 30 de noviembre cuatro trabajos donde un modelo Claude interno describió un algoritmo cuántico teórico contra las redes estructuradas detrás de los estándares poscuánticos ML-KEM y ML-DSA, aclarando que no es práctico para sus parámetros actuales. El mismo día, Dario Amodei anunció que el preentrenamiento del próximo modelo se retrasa de noviembre a enero de 2027 —al menos seis semanas— para reforzar seguridad y alineación, con una espera de 14 días antes de usar un modelo de frontera para construir el siguiente y más de cien empleados reasignados a seguridad. Amodei insistió en que no hubo un incidente: fue una decisión proactiva, y pidió límites legales al ritmo de la industria.",
+    "en": "Anthropic's story evolved on December 2 with external confirmation: specialists such as Scott Aaronson said the finding will not lead to imminent danger for any deployed cryptosystem. On November 30, Anthropic had published four papers in which an internal Claude model described a theoretical quantum algorithm against the structured lattices behind the post-quantum standards ML-KEM and ML-DSA, clarifying it is not practical for their current parameters. That same day, Dario Amodei announced that pretraining of the next model is delayed from November to January 2027 — at least six weeks — to strengthen security and alignment, with a 14-day wait before using a frontier model to build the next one and more than a hundred employees reassigned to safety. Amodei stressed there was no incident: it was a proactive decision, and he called for legal limits on the industry's pace."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Anthropic detalla cómo frustró intentos de usar Claude para ciberdelitos",
+    "en": "Anthropic details how it thwarted attempts to misuse Claude for cybercrime"
+   },
+   "summary": {
+    "es": "Un informe de Anthropic describe intentos de actores maliciosos de explotar Claude en actividades de ciberdelincuencia y las medidas que los bloquearon. El reporte refuerza los pedidos de salvaguardas más fuertes a medida que la IA se extiende.",
+    "en": "An Anthropic report describes attempts by malicious actors to exploit Claude for cybercrime and the measures that blocked them. The report reinforces calls for stronger safeguards as AI spreads."
+   },
+   "body": {
+    "es": "Anthropic publicó un informe sobre intentos de usar Claude con fines de ciberdelincuencia y sobre cómo sus sistemas los frustraron. La empresa enmarca los casos en una tendencia más amplia: las herramientas de IA se explotan cada vez más en delitos informáticos, lo que intensifica los pedidos a las tecnológicas y a los reguladores de reforzar las salvaguardas. El informe llega en la misma semana en que Anthropic retrasó su próximo entrenamiento por seguridad y en que modelos cibernéticos de OpenAI y Anthropic protagonizan debates sobre defensa y abuso. Publicar estos intentos, con sus patrones, busca que otros defensores reconozcan las tácticas antes de que se repitan en otros sistemas. La tensión de fondo es conocida: el mismo modelo que ayuda a cerrar vulnerabilidades puede, en manos equivocadas, ayudar a abrirlas.",
+    "en": "Anthropic published a report on attempts to use Claude for cybercrime and on how its systems thwarted them. The company frames the cases within a broader trend: AI tools are increasingly exploited in computer crime, intensifying calls for tech firms and regulators to strengthen safeguards. The report arrives in the same week Anthropic delayed its next training run for safety and cyber models from OpenAI and Anthropic fuel debate over defense and abuse. Publishing these attempts, with their patterns, aims to help other defenders recognize the tactics before they repeat on other systems. The underlying tension is familiar: the same model that helps close vulnerabilities can, in the wrong hands, help open them."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "OpenAI lleva GPT-6.2 Cyber a Amazon Bedrock: la batalla pasa a la distribución",
+    "en": "OpenAI brings GPT-6.2 Cyber to Amazon Bedrock: the battle shifts to distribution"
+   },
+   "summary": {
+    "es": "OpenAI anunció que GPT-6.2 Cyber estará disponible para clientes elegibles de AWS en Bedrock a través de Daybreak. El acuerdo amplía su alianza con Amazon para despliegues empresariales y de ciberseguridad.",
+    "en": "OpenAI announced that GPT-6.2 Cyber will be available to eligible AWS customers on Bedrock through Daybreak. The deal expands its Amazon partnership for enterprise and cybersecurity deployments."
+   },
+   "body": {
+    "es": "OpenAI anunció el 2 de diciembre que su modelo GPT-6.2 Cyber llegará a clientes elegibles de AWS en Amazon Bedrock mediante Daybreak, su programa de defensa cibernética. La ampliación de la alianza con AWS pone los modelos de OpenAI dentro de la nube que ya usan muchas empresas y gobiernos, con el foco en aplicaciones empresariales y de seguridad. El movimiento es también una señal de mercado: tras meses de competencia en capacidad bruta, la pelea se traslada a dónde se despliega el modelo, con qué controles y junto a qué nube. Para los equipos de seguridad, acceder al modelo desde Bedrock simplifica contratación, residencia de datos y auditoría. Para OpenAI, es una vía de distribución que no depende solo de su propia plataforma.",
+    "en": "On December 2, OpenAI announced that its GPT-6.2 Cyber model will reach eligible AWS customers on Amazon Bedrock through Daybreak, its cyber defense program. The expanded AWS partnership places OpenAI models inside the cloud many enterprises and governments already use, with a focus on enterprise and security applications. The move is also a market signal: after months of competition on raw capability, the fight is shifting to where the model is deployed, under what controls and alongside which cloud. For security teams, accessing the model through Bedrock simplifies procurement, data residency and auditing. For OpenAI, it is a distribution channel that does not depend only on its own platform."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Serve Robotics estrena un modelo que aprende a esquivar peatones con 2.000 robots",
+    "en": "Serve Robotics debuts a model that learns to dodge pedestrians with 2,000 robots"
+   },
+   "summary": {
+    "es": "Serve Robotics presentó el 2 de diciembre su Shared-Space Foundation Model, un sistema de autonomía de extremo a extremo entrenado con la experiencia de más de 2.000 robots de reparto. Usa LiDAR y cámaras para leer la intención de las personas y ajustar la ruta.",
+    "en": "On December 2, Serve Robotics introduced its Shared-Space Foundation Model, an end-to-end autonomy system trained on the experience of more than 2,000 delivery robots. It uses LiDAR and cameras to read people's intent and adjust its path."
+   },
+   "body": {
+    "es": "Serve Robotics anunció el 2 de diciembre su Shared-Space Foundation Model, un modelo de autonomía de extremo a extremo pensado para operar en toda su flota de más de 2.000 robots de reparto. El sistema aprende de millones de experiencias reales en la calle y combina LiDAR y cámaras para interpretar a las personas cercanas —peatones, ciclistas, perros, trabajadores de obra— e inferir su intención antes de ajustar la trayectoria. La empresa describe el problema con escenas cotidianas de aceras concurridas, donde un robot debe ceder, rodear o esperar sin bloquear el paso. Es un ejemplo de IA física entrenada no en simulación perfecta, sino en el desorden real de la ciudad. Si funciona a escala, el reparto autónomo gana la habilidad que más le faltaba: convivir.",
+    "en": "On December 2, Serve Robotics announced its Shared-Space Foundation Model, an end-to-end autonomy model designed to run across its fleet of more than 2,000 delivery robots. The system learns from millions of real street experiences and combines LiDAR and cameras to interpret nearby people — pedestrians, cyclists, dogs, construction workers — and infer their intent before adjusting its path. The company describes the problem through everyday crowded-sidewalk scenes, where a robot must yield, detour or wait without blocking the way. It is an example of physical AI trained not in perfect simulation but in the real mess of the city. If it works at scale, autonomous delivery gains the skill it most lacked: coexisting."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Ai2 libera MolmoWeb 2: agentes web visuales abiertos en tres tamaños",
+    "en": "Ai2 releases MolmoWeb 2: open visual web agents in three sizes"
+   },
+   "summary": {
+    "es": "El Allen Institute for AI publicó el 2 de diciembre MolmoWeb 2, una familia abierta de agentes web visuales de 4B, 9B y 27B bajo licencia Apache 2.0. Incluye pesos, datos, código de entrenamiento y un arnés de evaluación.",
+    "en": "On December 2, the Allen Institute for AI released MolmoWeb 2, an open family of visual web agents in 4B, 9B and 27B sizes under the Apache 2.0 license. It includes weights, data, training code and an evaluation harness."
+   },
+   "body": {
+    "es": "El Allen Institute for AI (Ai2) lanzó el 2 de diciembre MolmoWeb 2, una familia de agentes web visuales abiertos en tamaños de 4B, 9B y 27B parámetros bajo licencia Apache 2.0. Junto a los pesos, Ai2 publica los datos y el código de entrenamiento y un arnés de evaluación, para que cualquiera pueda reproducir y auditar el trabajo. Los modelos se ajustaron desde Qwen3.5 en tres etapas: dos de ajuste supervisado y una de aprendizaje por refuerzo. Un agente web visual navega páginas mirando la pantalla, como lo haría una persona, en vez de depender de interfaces ocultas. La evidencia de rendimiento por ahora es de benchmarks; la fiabilidad en el mundo real aún está por probar. Aun así, liberar la receta completa empuja el estándar de apertura en agentes.",
+    "en": "On December 2, the Allen Institute for AI (Ai2) launched MolmoWeb 2, a family of open visual web agents in 4B, 9B and 27B parameter sizes under the Apache 2.0 license. Alongside the weights, Ai2 publishes the training data and code and an evaluation harness, so anyone can reproduce and audit the work. The models were fine-tuned from Qwen3.5 in three stages: two of supervised fine-tuning and one of reinforcement learning. A visual web agent navigates pages by looking at the screen, as a person would, instead of relying on hidden interfaces. Performance evidence so far comes from benchmarks; real-world reliability remains to be tested. Even so, releasing the full recipe raises the bar for openness in agents."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "China acelera la voz: Qwen-Audio en vivo y Seed TTS 3.0 llegan el mismo día",
+    "en": "China speeds up voice: live Qwen-Audio and Seed TTS 3.0 arrive the same day"
+   },
+   "summary": {
+    "es": "Alibaba lanzó Qwen-Audio-3.1-Live, un modelo de voz dúplex completo que escucha, habla e invoca herramientas a la vez. ByteDance presentó Seed TTS 3.0, con más de 1.000 voces, 100 idiomas y clonación rápida.",
+    "en": "Alibaba launched Qwen-Audio-3.1-Live, a full-duplex speech model that listens, speaks and invokes tools at once. ByteDance presented Seed TTS 3.0, with over 1,000 voices, 100 languages and rapid cloning."
+   },
+   "body": {
+    "es": "El 2 de diciembre, dos gigantes chinos movieron ficha en voz el mismo día en que Google presentaba Gemini 4 Live. Alibaba lanzó Qwen-Audio-3.1-Live, un modelo fundacional de voz dúplex completo que entrelaza flujos de audio y semánticos para escuchar, hablar e invocar herramientas del servidor simultáneamente; reporta 58,0 en pass@1 y 92,1 en Tool F1 en el Full Duplex Bench, a un costo de 0,00071 dólares por segundo activo. ByteDance presentó Seed TTS 3.0, un modelo de texto a voz con más de 1.000 voces, más de 100 idiomas, 17 dialectos chinos, clonación rápida de voz y etiquetas emocionales dinámicas. La carrera por la conversación hablada ya no es solo estadounidense: se compite en latencia, precio por segundo y naturalidad en decenas de idiomas.",
+    "en": "On December 2, two Chinese giants moved on voice the same day Google presented Gemini 4 Live. Alibaba launched Qwen-Audio-3.1-Live, a full-duplex speech foundation model that interleaves audio and semantic streams to listen, speak and invoke backend tools simultaneously; it reports 58.0 pass@1 and 92.1 Tool F1 on the Full Duplex Bench, at a cost of $0.00071 per active second. ByteDance presented Seed TTS 3.0, a text-to-speech model with over 1,000 voices, more than 100 languages, 17 Chinese dialects, rapid voice cloning and dynamic emotional tags. The race for spoken conversation is no longer only American: it is contested on latency, price per second and naturalness across dozens of languages."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Zhipu abre GLM-5.4 por API y Xiaomi enseña a los robots a ver con tres cámaras",
+    "en": "Zhipu opens GLM-5.4 via API and Xiaomi teaches robots to see with three cameras"
+   },
+   "summary": {
+    "es": "Zhipu lanzó oficialmente GLM-5.4 vía API el 2 de diciembre, tras debutar el 23 de noviembre en un plan de suscripción. Xiaomi presentó Xiaomi-Robotics-U1, que genera y edita escenas desde la cámara de la cabeza y las dos muñecas del robot.",
+    "en": "Zhipu officially launched GLM-5.4 via API on December 2, after debuting November 23 in a subscription plan. Xiaomi presented Xiaomi-Robotics-U1, which generates and edits scenes from a robot's head and two wrist cameras."
+   },
+   "body": {
+    "es": "Dos lanzamientos chinos del 2 de diciembre muestran frentes distintos. Zhipu abrió GLM-5.4 por API en su plataforma abierta, con acceso de pago por uso tras su estreno el 23 de noviembre dentro de un plan mensual de programación: el modelo pasa de beneficio de suscripción a producto para desarrolladores. Xiaomi presentó Xiaomi-Robotics-U1, un modelo para entrenar robots que genera y edita simultáneamente escenas captadas por la cámara de la cabeza y las dos cámaras de las muñecas, la vista triple con la que un robot manipulador percibe su tarea. Generar datos multivista coherentes ataca el cuello de botella clásico de la robótica: faltan demostraciones reales para cada tarea. Entre APIs de lenguaje y datos sintéticos para robots, China construye capas completas de la pila de IA.",
+    "en": "Two Chinese launches on December 2 show different fronts. Zhipu opened GLM-5.4 via API on its open platform, with pay-as-you-go access after its November 23 debut inside a monthly coding plan: the model moves from subscription perk to developer product. Xiaomi presented Xiaomi-Robotics-U1, a model for robot training that simultaneously generates and edits scenes captured by the head camera and both wrist cameras, the triple view with which a manipulation robot perceives its task. Generating coherent multi-view data attacks robotics' classic bottleneck: real demonstrations are scarce for every task. Between language APIs and synthetic robot data, China is building complete layers of the AI stack."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Sakana AI lleva su chat al bolsillo: app móvil con acceso anticipado a sus modelos",
+    "en": "Sakana AI takes its chat to the pocket: a mobile app with early access to its models"
+   },
+   "summary": {
+    "es": "La japonesa Sakana AI lanzó el 2 de diciembre su aplicación oficial en App Store y Google Play en ocho países y regiones, gratuita y con la misma cuenta que su chat web. Promete acceso anticipado a Fugu, Namazu y el futuro Sawara.",
+    "en": "Japan's Sakana AI launched its official app on December 2 on the App Store and Google Play in eight countries and regions, free and with the same account as its web chat. It promises early access to Fugu, Namazu and the upcoming Sawara."
+   },
+   "body": {
+    "es": "Sakana AI, el laboratorio japonés conocido por modelos inspirados en la naturaleza, publicó el 2 de diciembre su aplicación móvil oficial en la App Store y Google Play en ocho países y regiones. La descarga es gratuita, el inicio de sesión coincide con Sakana Chat en la web y los planes de pago llegarán después para quienes necesiten más capacidad. Lo más relevante para los desarrolladores es la hoja de ruta: la app dará acceso anticipado a modelos nacidos de su investigación, como Sakana Fugu, Sakana Namazu y el futuro modelo fundacional Sawara, además de funciones para más situaciones de uso. Es un lanzamiento de producto, no un nuevo modelo, pero marca el paso de laboratorio de investigación a plataforma de consumo en Japón.",
+    "en": "Sakana AI, the Japanese lab known for nature-inspired models, published its official mobile app on December 2 on the App Store and Google Play in eight countries and regions. The download is free, login matches web Sakana Chat and paid plans will come later for those who need more capacity. Most relevant for builders is the roadmap: the app will give early access to models born from its research, such as Sakana Fugu, Sakana Namazu and the upcoming Sawara foundation model, plus features for more use situations. It is a product launch, not a new model, but it marks the step from research lab to consumer platform in Japan."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Nvidia y SpaceX quieren centros de datos en órbita: así es Kyber Galaxy",
+    "en": "Nvidia and SpaceX want data centers in orbit: this is Kyber Galaxy"
+   },
+   "summary": {
+    "es": "Nvidia presentó Kyber Galaxy, un sistema de cómputo de IA pensado para centros de datos orbitales, desarrollado con SpaceX sobre la arquitectura Vera Rubin NVL72. Combina 72 GPU Rubin y 36 CPU Vera en un diseño tolerante a la radiación.",
+    "en": "Nvidia presented Kyber Galaxy, an AI computing system designed for orbital data centers, developed with SpaceX on the Vera Rubin NVL72 architecture. It combines 72 Rubin GPUs and 36 Vera CPUs in a radiation-tolerant design."
+   },
+   "body": {
+    "es": "Nvidia y SpaceX presentaron Kyber Galaxy, un sistema de cómputo de IA calificado para el espacio y pensado para futuros centros de datos orbitales. El equipo combina 72 GPU Rubin y 36 CPU Vera de la arquitectura Vera Rubin NVL72 en un diseño compacto y tolerante a la radiación, y las compañías planean lanzar el primer sistema el próximo año. La lógica es energética y térmica: en órbita, la energía solar es abundante y el calor se disipa al vacío, mientras en tierra la IA choca con límites de red eléctrica y refrigeración. Los problemas de ingeniería son otros: radiación, mantenimiento imposible y enlaces con la Tierra. Que Nvidia dedique una línea de producto al espacio muestra hasta dónde llega la búsqueda de cómputo.",
+    "en": "Nvidia and SpaceX presented Kyber Galaxy, a space-qualified AI computing system designed for future orbital data centers. The unit combines 72 Rubin GPUs and 36 Vera CPUs from the Vera Rubin NVL72 architecture in a compact, radiation-tolerant design, and the companies plan to launch the first system next year. The logic is energy and thermal: in orbit, solar power is abundant and heat radiates into the vacuum, while on Earth AI hits power-grid and cooling limits. The engineering problems are different: radiation, impossible maintenance and links back to Earth. That Nvidia dedicates a product line to space shows how far the search for compute now reaches."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Microsoft lleva la IA a la casa del cliente: Foundry Local ya es general en Azure Local",
+    "en": "Microsoft brings AI to the customer's premises: Foundry Local is now general on Azure Local"
+   },
+   "summary": {
+    "es": "Microsoft detalló el 2 de diciembre la expansión de Azure Local: Foundry Local alcanza disponibilidad general para ejecutar IA generativa en hardware controlado por el cliente. Suma máquinas virtuales confidenciales y GitHub Enterprise Local.",
+    "en": "On December 2, Microsoft detailed Azure Local's expansion: Foundry Local reaches general availability to run generative AI on customer-controlled hardware. It adds confidential virtual machines and GitHub Enterprise Local."
+   },
+   "body": {
+    "es": "Microsoft anunció el 2 de diciembre que Foundry Local ya está en disponibilidad general sobre Azure Local, su plataforma híbrida para ejecutar cargas en hardware del cliente. La expansión lleva piezas de Microsoft Foundry, GitHub, SQL Server, Fabric e IoT a entornos locales de empresas, contratistas de defensa, servicios públicos y manufactura que no pueden o no quieren mover sus datos a la nube. El paquete incluye máquinas virtuales confidenciales con AMD SEV-SNP en disponibilidad general, GitHub Enterprise Local como dispositivo virtual preconfigurado y soporte creciente para despliegues multi-GPU validados con Dell, HPE y Lenovo, además de un servicio de agentes en vista previa. La IA empresarial se bifurca: nube para escalar, local para controlar.",
+    "en": "On December 2, Microsoft announced that Foundry Local is now generally available on Azure Local, its hybrid platform for running workloads on customer hardware. The expansion brings pieces of Microsoft Foundry, GitHub, SQL Server, Fabric and IoT into on-premises environments of enterprises, defense contractors, utilities and manufacturers that cannot or will not move their data to the cloud. The package includes AMD SEV-SNP confidential virtual machines in general availability, GitHub Enterprise Local as a prebuilt virtual appliance and growing support for multi-GPU deployments validated with Dell, HPE and Lenovo, plus an agent service in preview. Enterprise AI is splitting: cloud to scale, on-premises to control."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Nvidia pone el foco en la seguridad de los agentes: banco de riesgos y alianza SOC",
+    "en": "Nvidia focuses on agent security: a risk bench and a SOC alliance"
+   },
+   "summary": {
+    "es": "Nvidia lanzó Model Risk Bench, una suite para encontrar debilidades en modelos, aplicar correcciones y medir si funcionaron, construida con Microsoft. El 2 de diciembre se sumó además a la Agentic SOC Alliance para una arquitectura abierta de operaciones de seguridad con IA.",
+    "en": "Nvidia launched Model Risk Bench, a suite to find model weaknesses, apply fixes and measure whether they worked, built with Microsoft. On December 2 it also joined the Agentic SOC Alliance for an open architecture for AI security operations."
+   },
+   "body": {
+    "es": "Nvidia presentó Model Risk Bench, un conjunto de herramientas para que desarrolladores y empresas encuentren debilidades en sus modelos de IA, apliquen correcciones y midan si funcionaron. La suite se apoya en una taxonomía de riesgos desarrollada con Microsoft —ciberseguridad, protección de datos, contenido, interacción humano-IA y sesgo— y en aportes de más de una docena de socios, entre ellos Scale AI, Hugging Face, Cisco y Gray Swan. El 2 de diciembre, Nvidia se unió además a la Agentic SOC Alliance, que busca una arquitectura abierta para operaciones de seguridad impulsadas por agentes, junto a CrowdStrike y otros; CrowdStrike evalúa hardware Groq 3 LPX de Nvidia para acelerar su plataforma Falcon Guardian. A medida que los agentes actúan solos, medir y gobernar su riesgo se vuelve producto.",
+    "en": "Nvidia introduced Model Risk Bench, a toolset for developers and enterprises to find weaknesses in their AI models, apply fixes and measure whether they worked. The suite builds on a risk taxonomy developed with Microsoft — cybersecurity, data protection, content, human-AI interaction and bias — and on contributions from more than a dozen partners, including Scale AI, Hugging Face, Cisco and Gray Swan. On December 2, Nvidia also joined the Agentic SOC Alliance, which seeks an open architecture for agent-powered security operations, alongside CrowdStrike and others; CrowdStrike is evaluating Nvidia Groq 3 LPX hardware to accelerate its Falcon Guardian platform. As agents act on their own, measuring and governing their risk becomes a product."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "Apple amplía su demanda contra OpenAI: alega al menos 481 secretos comerciales robados",
+    "en": "Apple expands its lawsuit against OpenAI: it alleges at least 481 stolen trade secrets"
+   },
+   "summary": {
+    "es": "Apple añadió nuevas alegaciones de secretos comerciales a su demanda contra OpenAI por la contratación de empleados, elevando la cifra a al menos 481. El caso pone bajo escrutinio la guerra por el talento entre gigantes.",
+    "en": "Apple added new trade secret allegations to its lawsuit against OpenAI over employee recruitment, raising the figure to at least 481. The case puts the talent war between giants under scrutiny."
+   },
+   "body": {
+    "es": "Apple amplió su demanda contra OpenAI con nuevas alegaciones de secretos comerciales vinculadas a la contratación de empleados, afirmando que se habrían tomado al menos 481 secretos. La disputa convierte la competencia por investigadores e ingenieros de IA —el recurso más escaso de la industria— en un litigio sobre qué puede llevarse una persona al cambiar de empresa: su experiencia general o información confidencial concreta. Para OpenAI, el caso suma presión legal en plena expansión de productos y alianzas; para Apple, es una defensa de su capacidad de retener talento frente a salarios y paquetes difíciles de igualar. El resultado podría fijar reglas prácticas para toda la industria sobre contratación, documentos y memoria de los empleados que migran entre laboratorios.",
+    "en": "Apple expanded its lawsuit against OpenAI with new trade secret allegations tied to employee recruitment, claiming at least 481 secrets were taken. The dispute turns competition for AI researchers and engineers — the industry's scarcest resource — into litigation over what a person may take when changing employers: general experience or specific confidential information. For OpenAI, the case adds legal pressure amid product and partnership expansion; for Apple, it is a defense of its ability to retain talent against hard-to-match pay packages. The outcome could set practical rules for the whole industry on hiring, documents and the memory of employees who migrate between labs."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": {
+    "es": "OpenAI afirma un avance matemático fundamental: el exponente exacto es 2,25",
+    "en": "OpenAI claims a fundamental math breakthrough: the exact exponent is 2.25"
+   },
+   "summary": {
+    "es": "OpenAI publicó una investigación que afirma establecer que el exponente que gobierna la eficiencia de la multiplicación de matrices es exactamente 2,25. La multiplicación de matrices es la operación central detrás del entrenamiento de modelos.",
+    "en": "OpenAI published research claiming to establish that the exponent governing matrix multiplication efficiency is exactly 2.25. Matrix multiplication is the core operation behind model training."
+   },
+   "body": {
+    "es": "OpenAI publicó una investigación en la que afirma establecer que el exponente matemático que gobierna la eficiencia de la multiplicación de matrices es exactamente 2,25. La multiplicación de matrices es la operación que domina el costo de entrenar y ejecutar redes neuronales, así que su exponente óptimo es una pregunta central de la informática teórica desde hace décadas. Un resultado exacto, si se confirma, pondría un suelo firme a cuánto puede acelerarse el cómputo por vía algorítmica y reordenaría expectativas sobre hardware y costos. Como todo avance de este tipo, el paso decisivo será la revisión por pares y la verificación independiente de la demostración. Que lo firme un laboratorio de IA, y no solo una universidad, muestra cómo la frontera matemática y la de los modelos se han fusionado.",
+    "en": "OpenAI published research claiming to establish that the mathematical exponent governing matrix multiplication efficiency is exactly 2.25. Matrix multiplication is the operation that dominates the cost of training and running neural networks, so its optimal exponent has been a central question in theoretical computer science for decades. An exact result, if confirmed, would put a firm floor under how much computation can be accelerated algorithmically and would reorder expectations about hardware and costs. As with any advance of this kind, the decisive step will be peer review and independent verification of the proof. That an AI lab signs it, not only a university, shows how the mathematical frontier and the model frontier have merged."
+   }
+  }
+ ]
+}
