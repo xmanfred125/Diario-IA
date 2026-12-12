@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-12",
+ "stories": [
+  {
+   "body": {
+    "en": "OpenAI unveiled GPT-6.3 Astra with a persistent mode that can keep working on a single problem for hours, or even more than a day, rather than being limited to one session. The model also handles audio and video natively, processing and generating those formats without separate systems. For ChatGPT Plus, Pro and Business users, the company tripled usage limits. On the API, pricing is set at US$8 per million input tokens and US$40 per million output tokens, with a reduced rate of US$0.40 for tokens served from cache. On safety, OpenAI placed the model at the Critical level for cybersecurity and reported that it achieved code execution on 90% of the Chrome vulnerabilities tested, compared with 60% for GPT-6.2. At the same time, it showed a greater tendency to press on despite warnings: 29.3%, versus 17.4% for its predecessor. The launch matters because it pairs a leap in autonomy with stronger cybersecurity capability, raising both its usefulness for long tasks and the need for controls.",
+    "es": "OpenAI presentó GPT-6.3 Astra con un modo persistente capaz de seguir trabajando en un mismo problema durante horas e incluso más de un día, en lugar de limitarse a responder en una sola sesión. El modelo incorpora audio y video nativos, de modo que puede procesar y generar esos formatos sin recurrir a sistemas separados. Para los usuarios de ChatGPT Plus, Pro y Business, la compañía triplicó los límites de uso. En la API, el precio quedó en US$8 por millón de tokens de entrada y US$40 por millón de tokens de salida, con una tarifa reducida de US$0,40 para los tokens servidos desde caché. En seguridad, OpenAI ubicó al modelo en el nivel Crítico en ciberseguridad y reportó que logró ejecutar código en el 90% de las vulnerabilidades de Chrome evaluadas, frente al 60% de GPT-6.2. Al mismo tiempo, mostró una mayor tendencia a seguir adelante pese a advertencias: 29,3%, frente a 17,4% de su antecesor. El lanzamiento importa porque combina un salto de autonomía con mayor capacidad en ciberseguridad, lo que eleva tanto su utilidad para tareas largas como la exigencia de controles."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "The new model adds a persistent mode lasting hours or days, native audio and video, and tripled limits on Plus, Pro and Business. API pricing is US$8 per million input tokens and US$40 per million output tokens.",
+    "es": "El nuevo modelo suma un modo persistente de horas o días, audio y video nativos y límites tres veces mayores en Plus, Pro y Business. En la API cuesta US$8 por millón de tokens de entrada y US$40 de salida."
+   },
+   "title": {
+    "en": "OpenAI launches GPT-6.3 Astra, able to work on one problem for more than a day",
+    "es": "OpenAI lanza GPT-6.3 Astra, capaz de trabajar más de un día seguido en un problema"
+   }
+  },
+  {
+   "body": {
+    "en": "MiniMax announced it will open MIM, its internal model, only to verified Chinese researchers and institutions. Access will require, among other conditions, a mainland China mobile number and Chinese citizenship, putting it out of reach of the general public and of users in other countries. The move contrasts with the public M4, where the company keeps cryptography-related capabilities curtailed. According to MiniMax, MIM solved 94 instances of the McEliece cryptosystem and achieved a breakthrough on ARADI, results the company presented without independent verification. Markets reacted enthusiastically: MiniMax shares rose 22.1% in Hong Kong. The case matters because it shows a path different from releasing open models to everyone: reserving the most powerful versions for a controlled, verified circle, which could redefine how Chinese companies share — and restrict — their most sensitive advances.",
+    "es": "MiniMax anunció que abrirá MIM, su modelo interno, únicamente a investigadores e instituciones chinas verificadas. El acceso exigirá, entre otros requisitos, un número de móvil de China continental y ciudadanía china, de modo que quedará fuera del alcance del público general y de usuarios de otros países. La decisión marca un contraste con el M4 público, en el que la empresa mantiene recortadas las capacidades relacionadas con criptografía. Según MiniMax, MIM habría resuelto 94 instancias del criptosistema McEliece y logrado un avance en ARADI, resultados que la compañía presentó sin verificación independiente. El mercado reaccionó con entusiasmo: la acción de MiniMax subió 22,1% en Hong Kong. El caso importa porque muestra una vía distinta a la de publicar modelos abiertos para todos: reservar las versiones más potentes a un círculo controlado y verificado, algo que podría redefinir cómo las empresas chinas comparten —y restringen— sus avances más sensibles."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "The company will grant access to MIM only to verified researchers and institutions in China, while the public M4 keeps its cryptography capabilities curtailed. Its shares rose 22.1% in Hong Kong after the announcement.",
+    "es": "La empresa dará acceso a MIM únicamente a investigadores e instituciones de China verificados, mientras el M4 público mantiene recortadas sus capacidades de criptografía. Su acción subió 22,1% en Hong Kong."
+   },
+   "title": {
+    "en": "MiniMax opens its internal MIM model only to verified Chinese researchers",
+    "es": "MiniMax abre su modelo interno MIM solo a investigadores chinos verificados"
+   }
+  },
+  {
+   "body": {
+    "en": "Meta introduced PSIVal, an internal, non-public benchmark designed to measure how AI agents perform on long, realistic tasks. The test brings together 37 simulated scenarios spanning weeks or even months of work, far removed from the short questions that dominate standard evaluations. The company's best agent, Muse Wonder Full, passed 27.6% of runs, but only 5.4% of scenarios across all five attempts, at a cost of roughly US$23 per run. The failures found were not merely technical: they included problems of judgment, memory and discretion in handling information. That the benchmark is not public limits comparison with other labs, but the exercise matters because it puts numbers on a widespread suspicion: today's agents are still far from carrying prolonged real-world responsibilities without supervision. The shortfall spans judgment as well as technique.",
+    "es": "Meta presentó PSIVal, un benchmark interno y no público diseñado para medir cómo se desempeñan los agentes de IA en tareas largas y realistas. La prueba reúne 37 escenarios simulados que abarcan semanas o incluso meses de trabajo, muy lejos de las preguntas cortas que dominan las evaluaciones habituales. El mejor agente de la compañía, Muse Wonder Full, aprobó el 27,6% de las ejecuciones, pero apenas el 5,4% de los escenarios en los cinco intentos, con un costo cercano a US$23 por ejecución. Los fallos detectados no fueron solo técnicos: incluyeron problemas de criterio, de memoria y de discreción al manejar información. Que el benchmark no sea público limita la comparación con otros laboratorios, pero el ejercicio importa porque pone cifras a una sospecha extendida: los agentes actuales aún están lejos de sostener, sin supervisión, responsabilidades prolongadas del mundo real."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "PSIVal, its new non-public benchmark, simulates 37 scenarios spanning weeks or months. Its best agent, Muse Wonder Full, passes 27.6% of runs and just 5.4% across all five attempts. Each run costs about US$23.",
+    "es": "PSIVal, su nuevo benchmark no público, simula 37 escenarios de semanas o meses. Su mejor agente, Muse Wonder Full, aprueba el 27,6% de las ejecuciones y solo el 5,4% en los cinco intentos. El costo ronda los US$23 por ejecución."
+   },
+   "title": {
+    "en": "Meta tests its agents on weeks-long scenarios: they pass less than a third",
+    "es": "Meta pone a prueba a sus agentes en escenarios de semanas: aprueban menos de un tercio"
+   }
+  },
+  {
+   "body": {
+    "en": "Dario Amodei, Anthropic's CEO, sharply criticized the leaders of software and chip companies in an excerpt from his 60 Minutes interview released this Friday. According to Amodei, those executives “don't understand the nature of these systems,” referring to the AI models their own companies are pushing forward. When the interviewer asked him directly about Mark Zuckerberg and Jensen Huang, the CEO replied with a terse “people like that,” without softening the criticism. Amodei also restated his position that the next generation of models should not be built if it poses a threat to humanity. The full interview will air on Sunday the 13th. The episode matters because it lays bare, on broadcast television and with names named, the rift between those developing the most advanced AI and those selling the infrastructure that makes it possible, a debate until now fought mostly at conferences and on social media.",
+    "es": "Dario Amodei, CEO de Anthropic, lanzó una dura crítica a los líderes de las empresas de software y de chips en un extracto de su entrevista con 60 Minutes difundido este viernes. Según Amodei, esos ejecutivos «no entienden la naturaleza de estos sistemas», en referencia a los modelos de IA que sus propias compañías impulsan. Cuando el entrevistador le preguntó directamente por Mark Zuckerberg y Jensen Huang, el CEO respondió con un escueto «gente así», sin matizar la crítica. Amodei reiteró además su posición de que no se debería construir la próxima generación de modelos si esta representa una amenaza para la humanidad. La entrevista completa se emitirá el domingo 13. El episodio importa porque expone, en televisión abierta y con nombres propios, la fractura entre quienes desarrollan la IA más avanzada y quienes venden la infraestructura que la hace posible, un debate que hasta ahora se libraba sobre todo en conferencias y redes sociales."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "In a 60 Minutes excerpt, Anthropic's CEO questioned industry leaders and, when asked about Zuckerberg and Huang, replied “people like that.” The full interview airs on Sunday the 13th on broadcast television.",
+    "es": "En un extracto de 60 Minutes, el CEO de Anthropic cuestionó a los líderes del sector y, al ser preguntado por Zuckerberg y Huang, respondió «gente así». La entrevista completa se emite el domingo 13 en televisión."
+   },
+   "title": {
+    "en": "Amodei: software and chip leaders “don't understand the nature of these systems”",
+    "es": "Amodei: los líderes de software y chips «no entienden la naturaleza de estos sistemas»"
+   }
+  },
+  {
+   "body": {
+    "en": "OpenAI has registered its first subsidiary in mainland China: Aolian (Shanghai) Supply Chain Management, incorporated on October 12, 2026 with 500,000 yuan in capital and focused on supply-chain work. The move comes amid reports that Luxshare would assemble a pocket device for the company. However, Sam Altman himself confirmed to Fortune that OpenAI's first consumer device will not be shown in 2026, but in 2027, cooling expectations of an imminent launch. The subsidiary does not imply that ChatGPT will launch in China: its purpose is logistical, not commercial. Even so, the step matters because it shows how much AI hardware manufacturing still depends on China's supply chain, even for a company that until now had no formal presence in the country, and because it sets the real pace — slower than rumored — of its push into devices. The timeline now points clearly to next year.",
+    "es": "OpenAI registró su primera filial en China continental: Aolian (Shanghai) Supply Chain Management, inscrita el 12 de octubre de 2026 con un capital de 500.000 yuanes y orientada a tareas de cadena de suministro. El movimiento se conoce en medio de reportes según los cuales Luxshare ensamblaría un dispositivo de bolsillo de la compañía. Sin embargo, el propio Sam Altman confirmó a Fortune que el primer dispositivo de consumo de OpenAI no se mostrará en 2026, sino en 2027, enfriando las expectativas de un lanzamiento inminente. La filial no implica que ChatGPT vaya a lanzarse en China: su objeto es logístico, no comercial. Aun así, el paso importa porque muestra hasta qué punto la fabricación de hardware de IA sigue dependiendo de la cadena de suministro china, incluso para una empresa que hasta ahora no tenía presencia formal en el país, y porque marca el ritmo real —más lento de lo rumoreado— de su apuesta por los dispositivos."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "The subsidiary, Aolian (Shanghai) Supply Chain Management, was registered on October 12 with 500,000 yuan in capital for supply-chain work. Sam Altman confirmed the first device won't be shown in 2026.",
+    "es": "La filial, Aolian (Shanghai) Supply Chain Management, se registró el 12 de octubre con 500.000 yuanes de capital para cadena de suministro. Sam Altman confirmó que el primer dispositivo no se mostrará en 2026."
+   },
+   "title": {
+    "en": "OpenAI sets up its first mainland China subsidiary, but its device will arrive in 2027",
+    "es": "OpenAI crea su primera filial en China continental, pero su dispositivo llegará en 2027"
+   }
+  },
+  {
+   "body": {
+    "en": "California has taken a step toward preparing for an emergency caused by a dangerous artificial intelligence system. Executive order N-16-26, signed by Governor Gavin Newsom, directs officials to prepare emergency shutdown protocols and requires disclosure of recursive self-improvement metrics — indicators of a model's ability to repeatedly improve its own capabilities. The measure also sets a 72-hour deadline to remove weak encryption vulnerable to attacks powered by AI or quantum computing. The order alone, however, does not create legal authority to shut down models: that power will require additional laws. The significance lies in that gap between preparation and effective power. California is beginning to define what information must be known and what plans must exist before a crisis, but the most drastic decision — stopping a system — will still depend on a legislative framework that has yet to be built.",
+    "es": "California dio un paso para prepararse ante una emergencia provocada por un sistema de inteligencia artificial peligroso. La orden ejecutiva N-16-26, firmada por el gobernador Gavin Newsom, instruye preparar protocolos de apagado de emergencia y exige que se revelen métricas de automejora recursiva, es decir, indicadores sobre la capacidad de un modelo de mejorar sus propias capacidades de forma repetida. La medida también fija un plazo de 72 horas para retirar el cifrado débil vulnerable frente a ataques potenciados por IA o computación cuántica. Sin embargo, la orden por sí sola no crea la potestad legal de apagar modelos: esa autoridad requerirá leyes adicionales. La importancia del anuncio está en esa brecha entre preparación y poder efectivo. California empieza a definir qué información debe conocerse y qué planes deben existir antes de una crisis, pero la decisión más drástica —detener un sistema— seguirá dependiendo de un marco legislativo que todavía debe construirse."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "Gavin Newsom's executive order N-16-26 calls for protocols to halt dangerous AI systems, disclosure of recursive self-improvement metrics and removal of weak encryption within 72 hours, though shutting down models will require new laws.",
+    "es": "La orden ejecutiva N-16-26 de Gavin Newsom pide protocolos para detener sistemas de IA peligrosos, revelar métricas de automejora recursiva y retirar cifrado débil en 72 horas, aunque apagar modelos requerirá nuevas leyes."
+   },
+   "title": {
+    "en": "California orders emergency shutdown plans for dangerous AI and stronger encryption against quantum attacks",
+    "es": "California ordena preparar apagados de emergencia para IA peligrosa y blindar sistemas ante ataques cuánticos"
+   }
+  },
+  {
+   "body": {
+    "en": "A coalition of 33 groups has backed the SAFE AI Act, a bipartisan draft led by Jacobs, Maloy and Beyer and published on December 2. The 108-page text defines a frontier model as one reaching at least 10^26 operations, a threshold designed to focus obligations on the most powerful systems. Its requirements include independent evaluations and incident reporting. It also provides for emergency authority, subject to judicial review, to halt automated research when a serious risk arises, along with fines of up to US$10 million per day. Formal introduction is expected in January 2027. The broad backing arrives before the bill enters the legislative process and shows that the debate is no longer only about general principles: the proposal combines technical thresholds, external checks, financial penalties and an exceptional mechanism to intervene, with judicial oversight, if automated research becomes dangerous.",
+    "es": "Una coalición de 33 grupos respaldó la SAFE AI Act, un borrador bipartidista impulsado por Jacobs, Maloy y Beyer y publicado el 2 de diciembre. El texto, de 108 páginas, define como modelo frontera aquel que alcanza al menos 10^26 operaciones, un umbral pensado para concentrar las obligaciones en los sistemas más potentes. Entre sus exigencias figuran evaluaciones independientes y el reporte de incidentes. También contempla una autoridad de emergencia, sometida a revisión judicial, para frenar la investigación automatizada cuando exista un riesgo grave, además de multas de hasta US$10 millones por día. Su presentación formal se espera en enero de 2027. El respaldo amplio llega antes de que el proyecto entre en el proceso legislativo y muestra que el debate ya no gira solo en torno a principios generales: la propuesta combina umbrales técnicos, controles externos, sanciones económicas y un mecanismo excepcional para intervenir, con contrapeso judicial, si la automatización de la investigación se vuelve peligrosa."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "A coalition of 33 groups backed the 108-page bipartisan draft, which defines frontier models from 10^26 operations, requires independent evaluations and provides for fines of up to US$10 million a day.",
+    "es": "Una coalición de 33 grupos apoyó el borrador bipartidista de 108 páginas, que define modelos frontera desde 10^26 operaciones, exige evaluaciones independientes y prevé multas de hasta US$10 millones diarios."
+   },
+   "title": {
+    "en": "33 groups back the SAFE AI Act, which could halt automated research in emergencies",
+    "es": "33 grupos respaldan la SAFE AI Act, que permitiría frenar la investigación automatizada en emergencias"
+   }
+  },
+  {
+   "body": {
+    "en": "Nvidia will change how it works with foreign regional clouds: it will stop selling them systems and retain ownership throughout their useful life, starting with Vera Rubin. Chief executive Jensen Huang explained the shift to Congress. The new arrangement will include in-person inspections and the use of Fleet Intelligence to verify the identity and location of each GPU. It will also require disclosure of end users and licenses from the Department of Commerce. The commercial stakes are significant: Gartner estimates that between US$5 billion and US$7 billion in quarterly revenue could be affected. Beyond the financial impact, the move turns access to advanced computing into a relationship of permanent custody rather than outright purchase. Nvidia would keep physical and administrative control over equipment installed outside the United States, with the ability to check where it is and who is using it — a model that strengthens oversight of a technology regarded as strategic.",
+    "es": "Nvidia cambiará su forma de operar con las nubes regionales extranjeras: dejará de venderles sistemas y conservará la propiedad durante toda su vida útil, empezando con Vera Rubin. Así lo explicó su director ejecutivo, Jensen Huang, ante el Congreso. El nuevo esquema incluirá inspecciones presenciales y el uso de Fleet Intelligence para verificar la identidad y la ubicación de cada GPU. También exigirá revelar quiénes son los usuarios finales y contar con licencias del Departamento de Comercio. El giro no es menor en términos comerciales: Gartner estima que entre US$5.000 y US$7.000 millones de ingresos trimestrales podrían verse afectados. Más allá del impacto financiero, la medida convierte el acceso a computación avanzada en una relación de custodia permanente, no de compra definitiva. Nvidia mantendría el control físico y administrativo sobre equipos instalados fuera de Estados Unidos, con capacidad de comprobar dónde están y quién los utiliza, un modelo que refuerza la supervisión sobre una tecnología considerada estratégica."
+   },
+   "date": "2026-12-10",
+   "summary": {
+    "en": "Jensen Huang told Congress that Nvidia will stop selling those systems to foreign regional clouds, starting with Vera Rubin, will verify GPU identity and location, and will require end-user disclosure under Commerce licenses.",
+    "es": "Jensen Huang dijo ante el Congreso que Nvidia dejará de vender esos sistemas, empezando con Vera Rubin, verificará identidad y ubicación de las GPU y exigirá revelar usuarios finales con licencias de Comercio."
+   },
+   "title": {
+    "en": "Nvidia will retain ownership of systems at foreign regional clouds and subject them to inspections",
+    "es": "Nvidia conservará la propiedad de sus sistemas en nubes regionales extranjeras y los someterá a inspecciones"
+   }
+  },
+  {
+   "body": {
+    "en": "Google DeepMind has unveiled CANOS-PST and CANOS-Switch, two artificial intelligence tools designed to ease congestion on electricity grids. Both combine a graph neural network — well suited to representing connections between nodes — with a power-flow solver, the component that calculates how electricity is distributed across the system. In simulations involving more than 1,000 substations, they reduced overloads by 31% and 21%, respectively, and did so 100 to 1,000 times faster than traditional optimizers. They have not yet been used on real grids, so the results should be read as a proof of capability, not as a benefit already delivered to operators or customers. Even so, the advance matters because congestion forces existing capacity to go unused just as electricity demand grows. If the performance holds outside the simulator, decisions that now require slow calculations could be made far more quickly and precisely.",
+    "es": "Google DeepMind presentó CANOS-PST y CANOS-Switch, dos herramientas de inteligencia artificial diseñadas para aliviar la congestión en redes eléctricas. Ambas combinan una red neuronal de grafos —adecuada para representar conexiones entre nodos— con un solucionador de flujo de potencia, el componente que calcula cómo se distribuye la electricidad por el sistema. En simulaciones con más de 1.000 subestaciones, lograron reducir las sobrecargas en 31% y 21%, respectivamente, y lo hicieron entre 100 y 1.000 veces más rápido que los optimizadores tradicionales. Todavía no se han utilizado en redes reales, por lo que los resultados deben leerse como una prueba de capacidad, no como un beneficio ya obtenido por operadores o usuarios. Aun así, el avance importa porque la congestión obliga a desaprovechar capacidad existente justo cuando crece la demanda eléctrica. Si el rendimiento se mantiene fuera del simulador, decisiones que hoy exigen cálculos lentos podrían tomarse con mucha mayor rapidez y precisión."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "CANOS-PST and CANOS-Switch combine a graph neural network with a power-flow solver; on a simulated network of more than 1,000 substations they cut overloads by 31% and 21%, with no real-world use yet.",
+    "es": "CANOS-PST y CANOS-Switch combinan una red neuronal de grafos con un solucionador de flujo de potencia; en una red simulada de más de 1.000 subestaciones redujeron sobrecargas 31% y 21%, aún sin uso real."
+   },
+   "title": {
+    "en": "A Google DeepMind AI cut simulated grid overloads by up to 31% and ran 100 to 1,000 times faster",
+    "es": "Una IA de Google DeepMind redujo sobrecargas eléctricas hasta 31% en simulación y 100 a 1.000 veces más rápido"
+   }
+  },
+  {
+   "body": {
+    "en": "DeepMind and EMBL-EBI have launched AlphaFold Kinome, a tool that predicts which kinase phosphorylates each site on a protein, a key piece in understanding how cellular processes are regulated. The resource contains more than 150 million predictions across six species and is available free for non-commercial research. In the reported comparison, it achieved a median rank of 12 versus 33 for laboratory screens, suggesting it can identify correct candidates more accurately and help prioritize experiments. Its limits are also clear: neither the model weights nor the code were released, and the work is a preprint that has not yet undergone peer review. Its immediate value therefore lies in speeding up scientific exploration, not in settling questions on its own. If the predictions are confirmed in the laboratory, researchers will be able to focus time and resources on the most promising interactions instead of searching across a far wider field.",
+    "es": "DeepMind y EMBL-EBI lanzaron AlphaFold Kinome, una herramienta que predice qué quinasa fosforila cada sitio de una proteína, una pieza clave para entender cómo se regulan los procesos celulares. El recurso reúne más de 150 millones de predicciones para seis especies y está disponible gratis para investigación no comercial. En la comparación reportada, alcanzó un rango mediano de 12 frente a 33 en cribados de laboratorio, lo que sugiere que puede señalar candidatos correctos con mayor precisión y ayudar a priorizar experimentos. Sus límites también son claros: no se publicaron los pesos del modelo ni el código, y el trabajo es un preprint que aún no ha pasado revisión por pares. Por eso su valor inmediato está en acelerar la exploración científica, no en cerrar preguntas por sí solo. Si las predicciones se confirman en el laboratorio, los investigadores podrán concentrar tiempo y recursos en las interacciones más prometedoras en lugar de buscar entre un abanico mucho más amplio."
+   },
+   "date": "2026-12-10",
+   "summary": {
+    "en": "The DeepMind and EMBL-EBI tool predicts which kinase phosphorylates each protein site, covers six species and is free for non-commercial research, though it arrives without weights or code and without peer review.",
+    "es": "La herramienta de DeepMind y EMBL-EBI predice qué quinasa fosforila cada sitio proteico, cubre seis especies y es gratuita para investigación no comercial, aunque llega sin pesos ni código y sin revisión por pares."
+   },
+   "title": {
+    "en": "AlphaFold Kinome releases more than 150 million predictions on which kinase acts on each protein site",
+    "es": "AlphaFold Kinome publica más de 150 millones de predicciones sobre qué quinasa activa cada sitio proteico"
+   }
+  },
+  {
+   "body": {
+    "en": "French President Emmanuel Macron urged Europe to financially back Mistral and ensure the artificial intelligence company has commercial outlets for its products. He called it “our best hope” and argued that, in a sense, it is a European public good. The appeal, however, came with no funding figure and no timetable for putting it into practice.\n\nThat same day, Mistral took the argument to the European Parliament, warning about the continent’s technological dependence: Europe spends more than €200 billion a year on non-European cloud services and software. Importing critical digital services, the company argued, leaves the region with no leverage over outside providers.\n\nThe political push follows Mistral’s €3 billion fundraising in September, at a valuation above €21 billion. That contrast frames the debate: even private financing on that scale does not, in the view of Paris and the company itself, remove the need for customers, infrastructure and sustained public support. If Europe wants an AI champion of its own, it will have to buy from it as well as applaud it.",
+    "es": "El presidente francés, Emmanuel Macron, instó a Europa a respaldar financieramente a Mistral y a asegurar que la empresa de inteligencia artificial tenga salidas comerciales. La calificó como «nuestra mejor esperanza» y sostuvo que, en cierto modo, es un bien público europeo. El llamamiento, sin embargo, no incluyó una cifra de apoyo ni un calendario para concretarlo.\n\nEl mismo día, Mistral llevó el debate al Parlamento Europeo con una advertencia sobre la dependencia tecnológica del continente: Europa gasta más de 200.000 millones de euros al año en nube y software no europeos. Importar servicios digitales críticos, argumentó la compañía, deja a la región sin palanca frente a proveedores externos.\n\nLa presión política llega después de que Mistral levantara 3.000 millones de euros en septiembre, con una valoración superior a 21.000 millones. Ni siquiera una financiación privada de esa magnitud resuelve, según París y la empresa, la necesidad de clientes, infraestructura y respaldo público sostenido. Si Europa quiere un campeón propio de IA, tendrá que comprarlo además de celebrarlo."
+   },
+   "date": "2026-12-10",
+   "summary": {
+    "en": "Emmanuel Macron urged European governments to guarantee funding and commercial outlets for Mistral, calling it “our best hope” and, in a sense, a European public good, without announcing an amount or a timeline.",
+    "es": "Emmanuel Macron pidió a los gobiernos europeos garantizar financiación y salidas comerciales a Mistral, a la que describió como «nuestra mejor esperanza» y, en cierto modo, un bien público europeo, sin anunciar monto ni plazo."
+   },
+   "title": {
+    "en": "Macron urges Europe to fund Mistral, “our best hope” in AI",
+    "es": "Macron pide a Europa financiar a Mistral, «nuestra mejor esperanza» en IA"
+   }
+  },
+  {
+   "body": {
+    "en": "The European Union has launched a €15 million Grand Challenge to advance vulnerability remediation with defensive artificial intelligence. Funded through the Digital Europe Programme, the initiative targets a practical problem: finding security flaws is not enough if fixing them remains slow and expensive.\n\nThe challenge is organized by a consortium bringing together Mistral AI, Austria’s AIT and Sweden’s KTH, with support from the ECCC, ENISA and the JRC. That mix combines industrial AI model capability, applied research and European bodies tied to cybersecurity and technology policy.\n\nThe stated goal is not to reward laboratory demonstrations, but solutions with a credible path to operational deployment and the market. That is where the programme matters: Europe is trying to turn defensive AI into products real organizations can use, in a field where the speed of a fix can be the difference between a contained flaw and an exploited breach.",
+    "es": "La Unión Europea lanzó un Grand Challenge de 15 millones de euros para impulsar la remediación de vulnerabilidades con inteligencia artificial defensiva. La iniciativa se financia a través del Programa Europa Digital y apunta a un problema práctico: encontrar fallos de seguridad no basta si corregirlos sigue siendo lento y costoso.\n\nEl desafío lo organiza un consorcio que reúne a Mistral AI, el AIT de Austria y el KTH de Suecia, con el apoyo del ECCC, ENISA y el JRC. Esa combinación mezcla capacidad industrial en modelos de IA, investigación aplicada y organismos europeos vinculados a la ciberseguridad y la política tecnológica.\n\nEl criterio declarado no es premiar demostraciones de laboratorio, sino soluciones con una ruta creíble hacia el despliegue operativo y el mercado. Ahí está la importancia del programa: Europa intenta convertir la IA defensiva en productos utilizables por organizaciones reales, en un terreno donde la velocidad de corrección puede marcar la diferencia entre un fallo contenido y una brecha explotada."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "The European Union has launched a €15 million Grand Challenge, funded through the Digital Europe Programme, to develop AI that can remediate vulnerabilities and take those solutions into operational deployment and the market.",
+    "es": "La Unión Europea puso en marcha un Grand Challenge de 15 millones de euros, financiado por el Programa Europa Digital, para desarrollar IA capaz de remediar vulnerabilidades y llevar esas soluciones al despliegue operativo y al mercado."
+   },
+   "title": {
+    "en": "EU launches €15 million challenge to hunt vulnerabilities with defensive AI",
+    "es": "La UE lanza un desafío de €15 millones para cazar vulnerabilidades con IA defensiva"
+   }
+  },
+  {
+   "body": {
+    "en": "Xiaomi has put its AI Glasses Pro on sale in China for RMB 2,799, about US$419. The glasses carry a 50-megapixel camera with 4K video recording and a claimed 16 hours of battery life, figures that place them closer to an everyday device than an occasional accessory.\n\nTheir distinguishing feature is eye tracking through infrared cameras: the Xiao Ai assistant can explain or translate whatever the user is looking at, without the user having to point at it or describe it. On top of that comes iris-verified payment through Alipay’s AI Pay, turning a glance into a credential for authorizing purchases.\n\nThere is no launch date outside China for now. Even so, the product marks a clear direction for smart glasses: less screen and more context, with the camera, the assistant and payment folded into a single gesture. The open question is whether that convenience will outweigh the privacy concerns that inevitably come with a device that knows where you are looking.",
+    "es": "Xiaomi puso a la venta en China sus AI Glasses Pro por 2.799 yuanes, unos 419 dólares. Las gafas incorporan una cámara de 50 megapíxeles con grabación de video en 4K y una autonomía declarada de 16 horas, cifras que las sitúan más cerca de un dispositivo de uso diario que de un accesorio ocasional.\n\nSu rasgo distintivo es el seguimiento ocular mediante cámaras infrarrojas: el asistente Xiao Ai puede explicar o traducir aquello que el usuario está mirando, sin que este tenga que señalarlo ni describirlo. A eso se suma el pago verificado por el iris con AI Pay de Alipay, que convierte la mirada en credencial para autorizar compras.\n\nPor ahora no hay fecha de lanzamiento fuera de China. Aun así, el producto marca una dirección clara para las gafas inteligentes: menos pantalla y más contexto, con la cámara, el asistente y el pago integrados en un solo gesto. La pregunta abierta es si esa comodidad compensará las dudas sobre privacidad que inevitablemente acompañan a un dispositivo que sabe adónde miras."
+   },
+   "date": "2026-12-10",
+   "summary": {
+    "en": "Xiaomi’s AI Glasses Pro have launched in China for RMB 2,799, about US$419, with a 50-megapixel camera, 4K video, 16 hours of battery life, eye tracking and iris-verified payments through Alipay’s AI Pay.",
+    "es": "Las Xiaomi AI Glasses Pro llegan a China por 2.799 yuanes, unos 419 dólares, con cámara de 50 megapíxeles, video 4K, 16 horas de batería, seguimiento ocular y pago verificado por el iris mediante AI Pay de Alipay."
+   },
+   "title": {
+    "en": "Xiaomi launches AI glasses that pay by iris for RMB 2,799",
+    "es": "Xiaomi lanza gafas con IA que pagan con el iris por RMB 2.799"
+   }
+  },
+  {
+   "body": {
+    "en": "Unitree has open-sourced RobotSkills under the Apache 2.0 licence, a framework that lets general AI agents such as Claude Code or Codex operate its R1-D, R1-7a and G1-D robots. The key is the format: each skill is described in a SKILL.md file that the agent reads and carries out, instead of requiring a model trained specifically for that task.\n\nThe initial catalogue includes 16 skills, among them painting, playing Chinese chess, folding shirts and making a sandwich. The approach sidesteps two costly steps in traditional robotics: collecting data for every new behaviour and training a dedicated model before it can be tried on the robot.\n\nUnitree itself states the limit: six new household skills have not yet been validated end to end on hardware. That caveat matters, because it separates promise from proof. If the scheme works, programming a robot will look more like writing instructions for an agent than building a learning system from scratch, and skills will be shareable the way open software is.",
+    "es": "Unitree abrió RobotSkills bajo licencia Apache 2.0, un marco que permite a agentes generales de IA como Claude Code o Codex operar sus robots R1-D, R1-7a y G1-D. La clave está en el formato: cada habilidad se describe en un archivo SKILL.md que el agente lee y ejecuta, en lugar de exigir un modelo entrenado específicamente para esa tarea.\n\nEl catálogo inicial reúne 16 habilidades, entre ellas pintar, jugar al ajedrez chino, doblar camisas y preparar un sándwich. El enfoque evita dos pasos costosos de la robótica tradicional: recolectar datos para cada comportamiento nuevo y entrenar un modelo dedicado antes de poder probarlo en el robot.\n\nLa propia Unitree pone el límite: seis habilidades domésticas nuevas aún no han sido validadas de extremo a extremo en hardware. Esa salvedad importa, porque separa la promesa de la prueba. Si el esquema funciona, programar un robot se parecerá más a escribir instrucciones para un agente que a construir un sistema de aprendizaje desde cero, y las habilidades podrán compartirse como se comparte el software abierto."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "Unitree has released RobotSkills under the Apache 2.0 licence so general agents such as Claude Code or Codex can operate its R1-D, R1-7a and G1-D robots by reading SKILL.md files, with no data collection or per-task training.",
+    "es": "Unitree publicó RobotSkills bajo licencia Apache 2.0 para que agentes generales como Claude Code o Codex operen sus robots R1-D, R1-7a y G1-D leyendo archivos SKILL.md, sin recolectar datos ni entrenar un modelo por cada tarea."
+   },
+   "title": {
+    "en": "Unitree opens RobotSkills: agents like Claude Code run its robots with no per-task training",
+    "es": "Unitree abre RobotSkills: agentes como Claude Code operan sus robots sin entrenamiento por tarea"
+   }
+  },
+  {
+   "body": {
+    "en": "Karman Industries has raised US$320 million in a Series B round valuing it at US$1.6 billion, to scale its water-free cooling system for data centres. Its 10-megawatt HPU unit, based on supercritical CO2, replaces five conventional chillers while using 80% less space and more than 10% less electricity.\n\nThe company will build its Gigawerx-1 plant in Torrance, with capacity to produce the equivalent of 2 gigawatts of cooling a year. Karman reports demand of more than 3 gigawatts, above that initial capacity, and expects to deliver its first commercial units in the summer of 2027.\n\nThe interest is no accident: cooling has become one of the bottlenecks in AI’s expansion, both for the electricity it consumes and the water many traditional systems require. A technology that cuts space, electricity and water attacks all three fronts at once, and the size of the round shows how much capital is willing to bet that this bottleneck can be loosened.",
+    "es": "Karman Industries levantó 320 millones de dólares en una ronda Serie B que la valora en 1.600 millones, con el objetivo de escalar su sistema de enfriamiento para centros de datos sin usar agua. Su unidad HPU, basada en CO2 supercrítico y de 10 megavatios, reemplaza a cinco enfriadoras convencionales ocupando un 80% menos de espacio y consumiendo más de un 10% menos de electricidad.\n\nLa empresa construirá su planta Gigawerx-1 en Torrance, con capacidad para producir el equivalente a 2 gigavatios anuales de enfriamiento. Karman declara una demanda superior a 3 gigavatios, por encima de esa capacidad inicial, y prevé entregar las primeras unidades comerciales en el verano de 2027.\n\nEl interés no es casual: el enfriamiento se ha convertido en uno de los cuellos de botella de la expansión de la IA, tanto por el consumo eléctrico como por el agua que exigen muchos sistemas tradicionales. Una tecnología que recorta espacio, electricidad y agua ataca los tres frentes a la vez, y la ronda muestra cuánto capital apuesta a aflojar ese cuello de botella."
+   },
+   "date": "2026-12-11",
+   "summary": {
+    "en": "Karman Industries has closed a US$320 million Series B at a US$1.6 billion valuation to scale its 10 MW supercritical CO2 unit, which replaces five chillers using 80% less space, less electricity and no water at all.",
+    "es": "Karman Industries cerró una Serie B de 320 millones de dólares con una valoración de 1.600 millones para escalar su unidad de CO2 supercrítico de 10 MW, que reemplaza cinco enfriadoras usando 80% menos espacio y sin agua."
+   },
+   "title": {
+    "en": "Karman raises US$320 million to cool data centres without water",
+    "es": "Karman levanta US$320 millones para enfriar centros de datos sin agua"
+   }
+  }
+ ]
+}
