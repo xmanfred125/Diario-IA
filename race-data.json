@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "sources": [
     {
       "name": "LMArena",
@@ -211,262 +211,262 @@
       {
         "model": "GPT-6.3 Astra (Max)",
         "creator": "OpenAI",
-        "score": 64
-      },
-      {
-        "model": "GPT-6.3 Astra (Persistent)",
-        "creator": "OpenAI",
-        "score": 63
+        "score": 61
       },
       {
         "model": "GPT-6.3 Astra (Xhigh)",
         "creator": "OpenAI",
-        "score": 62
-      },
-      {
-        "model": "GPT-6.2 Astra (Xhigh)",
-        "creator": "OpenAI",
-        "score": 62
-      },
-      {
-        "model": "GPT-6.2 Astra (Max)",
-        "creator": "OpenAI",
-        "score": 62
+        "score": 59
       },
       {
         "model": "Gemini 4 Neon (Xhigh)",
         "creator": "Google",
-        "score": 62
+        "score": 59
       },
       {
         "model": "GPT-6.3 Astra (High)",
         "creator": "OpenAI",
-        "score": 61
-      },
-      {
-        "model": "Gemini 4 Carbon (High)",
-        "creator": "Google",
-        "score": 60
+        "score": 58
       },
       {
         "model": "Gemini 4 Neon (High)",
         "creator": "Google",
-        "score": 60
-      },
-      {
-        "model": "GPT-6.2 Astra (High)",
-        "creator": "OpenAI",
-        "score": 60
-      },
-      {
-        "model": "Gemini 4 Carbon (Medium)",
-        "creator": "Google",
-        "score": 58
-      },
-      {
-        "model": "GPT-6 Astra (Max)",
-        "creator": "OpenAI",
         "score": 57
+      },
+      {
+        "model": "Gemini 4 Carbon (High)",
+        "creator": "Google",
+        "score": 55
+      },
+      {
+        "model": "Gemini Helium (Xhigh)",
+        "creator": "Google",
+        "score": 55
       },
       {
         "model": "GPT-6.3 Astra (Medium)",
         "creator": "OpenAI",
-        "score": 57
-      },
-      {
-        "model": "GPT-6.2 Astra (Medium)",
-        "creator": "OpenAI",
-        "score": 57
+        "score": 54
       },
       {
         "model": "GPT-6.2 Sol (Max)",
         "creator": "OpenAI",
-        "score": 57
+        "score": 54
+      },
+      {
+        "model": "Gemini 4 Carbon (Medium)",
+        "creator": "Google",
+        "score": 53
+      },
+      {
+        "model": "GPT-6.2 Sol (Xhigh)",
+        "creator": "OpenAI",
+        "score": 52
+      },
+      {
+        "model": "Gemini 4 Neon (Medium)",
+        "creator": "Google",
+        "score": 51
+      },
+      {
+        "model": "GPT-6.2 Sol (High)",
+        "creator": "OpenAI",
+        "score": 51
+      },
+      {
+        "model": "Gemini Helium (High)",
+        "creator": "Google",
+        "score": 50
+      },
+      {
+        "model": "Gemini 4 Carbon (Low)",
+        "creator": "Google",
+        "score": 50
       }
     ],
     "aa_coding": [],
     "aa_cost": [
       {
-        "model": "MiniMax-M4 (Max)",
-        "creator": "MiniMax",
-        "score": 1.38,
-        "quality": 47
-      },
-      {
         "model": "GPT-6.1 Terra (Max)",
         "creator": "OpenAI",
         "score": 2.0,
-        "quality": 51
+        "quality": 47
       },
       {
-        "model": "GPT-6.1 Terra (Xhigh)",
-        "creator": "OpenAI",
-        "score": 2.0,
-        "quality": 45
+        "model": "Gemini Helium (High)",
+        "creator": "Google",
+        "score": 3.0,
+        "quality": 50
       },
       {
         "model": "Gemini 4 Hydrogen (Xhigh)",
         "creator": "Google",
         "score": 3.0,
-        "quality": 54
+        "quality": 50
       },
       {
         "model": "Gemini 4 Hydrogen (High)",
         "creator": "Google",
         "score": 3.0,
-        "quality": 51
+        "quality": 47
       },
       {
-        "model": "GPT-6.1 Sol (Xhigh)",
-        "creator": "OpenAI",
-        "score": 4.0,
-        "quality": 52
+        "model": "Gemini Helium (Xhigh)",
+        "creator": "Google",
+        "score": 3.0,
+        "quality": 55
       },
       {
         "model": "GPT-6.2 Sol (Xhigh)",
         "creator": "OpenAI",
         "score": 4.0,
-        "quality": 56
-      },
-      {
-        "model": "GPT-6.1 Sol (High)",
-        "creator": "OpenAI",
-        "score": 4.0,
-        "quality": 50
-      },
-      {
-        "model": "Kimi K3.1 Pro",
-        "creator": "Kimi",
-        "score": 4.0,
-        "quality": 47
+        "quality": 52
       },
       {
         "model": "GPT-6.2 Sol (Medium)",
         "creator": "OpenAI",
         "score": 4.0,
-        "quality": 52
+        "quality": 48
       },
       {
         "model": "GPT-6.2 Sol (Max)",
         "creator": "OpenAI",
         "score": 4.0,
-        "quality": 57
-      },
-      {
-        "model": "GPT-6.1 Sol (Medium)",
-        "creator": "OpenAI",
-        "score": 4.0,
-        "quality": 46
-      },
-      {
-        "model": "GPT-6.1 Sol (Max)",
-        "creator": "OpenAI",
-        "score": 4.0,
-        "quality": 55
+        "quality": 54
       },
       {
         "model": "GPT-6.2 Sol (High)",
         "creator": "OpenAI",
         "score": 4.0,
-        "quality": 55
+        "quality": 51
       },
       {
         "model": "Gemini 4 Neon (Medium)",
         "creator": "Google",
         "score": 6.0,
-        "quality": 55
-      }
-    ],
-    "aa_speed": [
-      {
-        "model": "Gemini 4 Hydrogen (Xhigh)",
-        "creator": "Google",
-        "score": 196,
-        "quality": 54
-      },
-      {
-        "model": "Gemini 4 Hydrogen (High)",
-        "creator": "Google",
-        "score": 193,
         "quality": 51
-      },
-      {
-        "model": "Gemini 4 Neon (Medium)",
-        "creator": "Google",
-        "score": 132,
-        "quality": 55
-      },
-      {
-        "model": "Gemini 4 Neon (High)",
-        "creator": "Google",
-        "score": 131,
-        "quality": 60
       },
       {
         "model": "Gemini 4 Neon (Xhigh)",
         "creator": "Google",
-        "score": 120,
-        "quality": 62
+        "score": 6.0,
+        "quality": 59
       },
       {
-        "model": "Gemini 4 Carbon (High)",
+        "model": "Gemini 4 Neon (High)",
         "creator": "Google",
-        "score": 84,
-        "quality": 60
+        "score": 6.0,
+        "quality": 57
       },
       {
         "model": "Gemini 4 Carbon (Medium)",
         "creator": "Google",
-        "score": 83,
-        "quality": 58
+        "score": 8.0,
+        "quality": 53
       },
       {
-        "model": "MiniMax-M4 (Max)",
-        "creator": "MiniMax",
-        "score": 82,
+        "model": "Gemini 4 Carbon (High)",
+        "creator": "Google",
+        "score": 8.0,
+        "quality": 55
+      },
+      {
+        "model": "Gemini 4 Carbon (Low)",
+        "creator": "Google",
+        "score": 8.0,
+        "quality": 50
+      }
+    ],
+    "aa_speed": [
+      {
+        "model": "Gemini Helium (High)",
+        "creator": "Google",
+        "score": 248,
+        "quality": 50
+      },
+      {
+        "model": "Gemini Helium (Xhigh)",
+        "creator": "Google",
+        "score": 243,
+        "quality": 55
+      },
+      {
+        "model": "Gemini 4 Hydrogen (Xhigh)",
+        "creator": "Google",
+        "score": 212,
+        "quality": 50
+      },
+      {
+        "model": "Gemini 4 Hydrogen (High)",
+        "creator": "Google",
+        "score": 197,
         "quality": 47
       },
       {
-        "model": "Gemini 4 Argon (Medium)",
+        "model": "Gemini 4 Neon (Xhigh)",
         "creator": "Google",
-        "score": 80,
-        "quality": 48
+        "score": 131,
+        "quality": 59
       },
       {
-        "model": "Gemini 4 Argon (High)",
+        "model": "Gemini 4 Neon (Medium)",
         "creator": "Google",
-        "score": 80,
+        "score": 128,
         "quality": 51
+      },
+      {
+        "model": "Gemini 4 Neon (High)",
+        "creator": "Google",
+        "score": 127,
+        "quality": 57
+      },
+      {
+        "model": "Gemini 4 Carbon (High)",
+        "creator": "Google",
+        "score": 94,
+        "quality": 55
+      },
+      {
+        "model": "Gemini 4 Carbon (Medium)",
+        "creator": "Google",
+        "score": 93,
+        "quality": 53
       },
       {
         "model": "Gemini 4 Carbon (Low)",
         "creator": "Google",
         "score": 78,
-        "quality": 54
-      },
-      {
-        "model": "GPT-6.2 Sol (High)",
-        "creator": "OpenAI",
-        "score": 67,
-        "quality": 55
+        "quality": 50
       },
       {
         "model": "GPT-6.2 Sol (Xhigh)",
         "creator": "OpenAI",
-        "score": 66,
-        "quality": 56
-      },
-      {
-        "model": "GPT-6.2 Sol (Max)",
-        "creator": "OpenAI",
-        "score": 66,
-        "quality": 57
+        "score": 70,
+        "quality": 52
       },
       {
         "model": "GPT-6.2 Sol (Medium)",
         "creator": "OpenAI",
-        "score": 65,
-        "quality": 52
+        "score": 69,
+        "quality": 48
+      },
+      {
+        "model": "GPT-6.2 Sol (High)",
+        "creator": "OpenAI",
+        "score": 69,
+        "quality": 51
+      },
+      {
+        "model": "GPT-6.2 Sol (Max)",
+        "creator": "OpenAI",
+        "score": 68,
+        "quality": 54
+      },
+      {
+        "model": "GPT-6.1 Terra (Max)",
+        "creator": "OpenAI",
+        "score": 61,
+        "quality": 47
       }
     ],
     "reliability": [
@@ -533,19 +533,7 @@
     ],
     "capacity": [
       {
-        "model": "GPT-6.1 Sol",
-        "creator": "OpenAI",
-        "score": "1.1M",
-        "raw": 1050000
-      },
-      {
         "model": "GPT-6.3 Astra",
-        "creator": "OpenAI",
-        "score": "1.1M",
-        "raw": 1050000
-      },
-      {
-        "model": "GPT-6 Astra",
         "creator": "OpenAI",
         "score": "1.1M",
         "raw": 1050000
@@ -557,28 +545,10 @@
         "raw": 1050000
       },
       {
-        "model": "GPT-6.3 Astra (Persistent)",
-        "creator": "OpenAI",
-        "score": "1.1M",
-        "raw": 1050000
-      },
-      {
-        "model": "GPT-6.2 Astra",
-        "creator": "OpenAI",
-        "score": "1.1M",
-        "raw": 1050000
-      },
-      {
         "model": "GPT-6.1 Terra",
         "creator": "OpenAI",
         "score": "1.1M",
         "raw": 1050000
-      },
-      {
-        "model": "MiniMax-M4",
-        "creator": "MiniMax",
-        "score": "1M",
-        "raw": 1048576
       },
       {
         "model": "Gemini 4 Carbon",
@@ -593,14 +563,8 @@
         "raw": 1048576
       },
       {
-        "model": "Gemini 4 Argon",
+        "model": "Gemini Helium",
         "creator": "Google",
-        "score": "1M",
-        "raw": 1048576
-      },
-      {
-        "model": "Kimi K3.1 Pro",
-        "creator": "Kimi",
         "score": "1M",
         "raw": 1048576
       },
