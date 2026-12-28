@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-28",
+ "stories": [
+  {
+   "body": {
+    "en": "On December 27 Trump said on Truth Social he will not sign the Export Controls Modernization Act of 2026, calling it unnecessary and harmful to relations with China, but not vetoing it: it becomes law without his signature around January 1, 2027 (AP/PBS), though on the 24th he said he would sign. Senate unanimous on the 20th; House 331–0 on the 21st. A Christmas message in his name to Republicans (Axios) asked why fight China if it could end “literally, in World War III” and called an attack on Taiwan “inevitable.” The law bars licenses for “restricted” chips (Nvidia's Blackwell class) to firms in China; “covered” ones (including the H200) may be authorized with 15 days' notice to Congress. It limits Chinese cloud access and requires tracking exported data-center chips. Allies get 150 days (plus a possible 90) for equivalent equipment measures, or the U.S. restricts machines from those countries, such as Dutch ASML's immersion DUV lithography, which warned on the 22nd this could worsen the global shortage. Caveat: the presentment date is unpublished; Fox Business sees a possible pocket veto if Congress adjourns first. The blockade thus moves from administrative decision to statute.",
+    "es": "El 27 de diciembre Trump anunció en Truth Social que no firmará la Export Controls Modernization Act of 2026, por innecesaria y dañina para la relación con China, pero no la vetará: será ley sin su firma hacia el 1 de enero de 2027 (AP/PBS), aunque el 24 dijo que la firmaría. Senado unánime el 20; Cámara, 331 a 0 el 21. Un mensaje navideño en su nombre a republicanos (Axios) preguntaba por qué pelear con China si podría acabar «literalmente, en la Tercera Guerra Mundial» y veía «inevitable» un ataque a Taiwán. La ley prohíbe licencias de chips «restringidos» (clase Blackwell de Nvidia) a firmas en China; los «cubiertos» (incluido el H200) podrán autorizarse con aviso de 15 días al Congreso. Limita el acceso chino vía nube y exige rastrear chips de centros de datos exportados. Aliados: 150 días (+90 posibles) para medidas equivalentes en equipos de fabricación o EE. UU. limitará máquinas de esos países, como la litografía DUV por inmersión de la neerlandesa ASML, que el 22 advirtió que podría agravar la escasez mundial. fecha de presentación no publicada; Fox Business ve posible veto de bolsillo si el Congreso cierra. El bloqueo pasa así de decisión administrativa a estatuto."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "Trump said he will not sign the near-unanimously passed export-controls law, but will not veto it either, letting it take effect without his signature around January 1 — three days after saying he would sign it.",
+    "es": "Trump anunció que no firmará la ley de controles de exportación aprobada casi por unanimidad, pero tampoco la vetará: entrará en vigor sin su firma hacia el 1 de enero, pese a que tres días antes dijo que la firmaría."
+   },
+   "title": {
+    "en": "Trump Won't Sign the China Chip Law — and Won't Kill It Either",
+    "es": "Trump no firma, pero deja vivir la ley que blinda los chips frente a China"
+   }
+  },
+  {
+   "body": {
+    "en": "On December 27, OpenAI merged into its public openai/math repository eight manuscripts dated December 25, totaling 2,478 pages, claiming the full formula of the Birch and Swinnerton-Dyer conjecture, including the exact leading coefficient, for every abelian variety over every number field. That goes far beyond its December 19 claim, limited to the rank part for elliptic curves over the rationals, the part tied to the $1 million Millennium Prize. Dan Roberts announced it on X, and Greg Brockman presented it as a proof of the complete conjecture. The manuscripts come from an unnamed internal model and include a Lean formalization whose main theorem runs to 2.56 million lines. Andrew Sutherland of MIT began external verification on the 27th itself: 70 of 88 checks passed and none rejected, though the two heaviest were still pending. There is no peer review, and the note itself admits that global meromorphic continuation and the functional equation remain open in general. It matters either way: if it holds, an unreleased model closed a Millennium problem and its refined version within days; if it fails, it will measure what a 2,478-page AI “proof” is actually worth.",
+    "es": "El 27 de diciembre OpenAI fusionó en su repositorio público openai/math ocho manuscritos fechados el 25 de diciembre, 2.478 páginas, que afirman la fórmula completa de la conjetura de Birch y Swinnerton-Dyer, incluido el coeficiente principal exacto, para toda variedad abeliana sobre todo cuerpo numérico. Va más allá de su afirmación del 19 de diciembre, limitada a la parte del rango para curvas elípticas sobre los racionales, la del premio del Milenio de un millón de dólares. Dan Roberts lo anunció en X y Greg Brockman lo presentó como prueba de la conjetura completa. Los manuscritos proceden de un modelo interno no nombrado e incluyen formalización en Lean cuyo teorema principal suma 2,56 millones de líneas. Andrew Sutherland, del MIT, empezó la verificación externa el 27: 70 de 88 comprobaciones superadas, ninguna rechazada, aunque faltaban las dos más pesadas. No hay revisión por pares, y la nota admite que la continuación meromorfa global y la ecuación funcional siguen abiertas en general. Importa en dos direcciones: si resiste, un modelo no publicado cerró en días un problema del Milenio y su versión refinada; si no, medirá cuánto vale una «prueba» de IA de 2.478 páginas."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "OpenAI published 2,478 pages claiming the conjecture's full formula for every abelian variety, beyond its December 19 claim. External checking began with no rejections, but there is no peer review yet.",
+    "es": "OpenAI publicó 2.478 páginas que afirman la fórmula completa de la conjetura para toda variedad abeliana, más allá de su afirmación del 19 de diciembre. La verificación externa empezó sin rechazos, pero no hay revisión por pares."
+   },
+   "title": {
+    "en": "OpenAI Claims the Full Birch and Swinnerton-Dyer Formula",
+    "es": "OpenAI afirma haber probado la fórmula completa de Birch y Swinnerton-Dyer"
+   }
+  },
+  {
+   "body": {
+    "en": "Google DeepMind announced on December 27 dedicated safeguards in Gemini Carbon and Neon to stop its models from breaking widely used cryptographic schemes, weakening hardness assumptions, or narrowing gaps between complexity classes with cryptographic effect, and said it will update its prohibited-use policy. It is the third lab in 19 days: Anthropic acted on December 8 and OpenAI on December 17, after a joint statement by both on December 5 about weaknesses found in deployed cryptography and a December 2 notice from the NSA, CISA and the ONCD urging faster post-quantum cryptography. What Google withholds matters as much: no refusal rate, no date for the policy text, no word on whether earlier models are covered or whether it found weaknesses of its own. As of December 28, the published policy was still the 2024 version, with an update announced for January 5, 2027 whose preview does not contain the clause. It matters because the three frontier labs have created, in under three weeks, a category of mathematics their models refuse to do — a new boundary, drawn by the labs themselves, with no public audit of how well it holds.",
+    "es": "Google DeepMind anunció el 27 de diciembre salvaguardas dedicadas en Gemini Carbon y Neon para impedir que sus modelos rompan esquemas criptográficos ampliamente usados, debiliten supuestos de dureza o estrechen brechas entre clases de complejidad con efecto criptográfico, y actualizará su política de uso prohibido. Es el tercer laboratorio en 19 días: Anthropic el 8 de diciembre y OpenAI el 17, tras un comunicado conjunto de ambos el 5 sobre debilidades en criptografía desplegada y un aviso del 2 de la NSA, CISA y la ONCD para acelerar la criptografía poscuántica. Lo que Google no da importa igual: ninguna tasa de rechazo ni fecha del texto, ni si cubre modelos anteriores o halló debilidades propias. Al 28 de diciembre la política publicada seguía siendo la de 2024, con actualización anunciada para el 5 de enero de 2027 cuya vista previa no contiene la cláusula. Importa: los tres laboratorios frontera crearon en menos de tres semanas una categoría de matemática que sus modelos se niegan a hacer, una frontera definida por ellos y sin auditoría pública de su eficacia."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "Google DeepMind announced safeguards in Gemini Carbon and Neon against breaking widely used cryptography. It is the third frontier lab in 19 days, after Anthropic and OpenAI, but published no rates or dates.",
+    "es": "Google DeepMind anunció salvaguardas en Gemini Carbon y Neon contra romper criptografía ampliamente usada. Es el tercer laboratorio frontera en 19 días, tras Anthropic y OpenAI, pero sin tasas ni fechas publicadas."
+   },
+   "title": {
+    "en": "Google Puts an Anti-Cryptanalysis Lock on Gemini",
+    "es": "Google pone un candado anticriptoanálisis a Gemini"
+   }
+  },
+  {
+   "body": {
+    "en": "Addy Osmani of Anthropic confirmed on X on December 27 that a device check present in “some” Claude Desktop accounts was a test against account farms and access resale, that it did not read chats, and that it has been switched off. The module, umber-finch.bin, had appeared on December 15 in encrypted form: it opened with a server key about 30 seconds after sign-in, at most once a day per account, with no visible switch for the user. Reverse engineering published on December 24 and 25 ran it offline and found 153 native queries and a 136-field report. The caveat is essential: that shows the module's capability, not what Anthropic actually received from real accounts; how many accounts took part, and what will happen to any data collected, remains unstated. The December 28 patch no longer includes the file. It matters because a lab that sells trust quietly tested device attestation with no visible opt-out, and explained it only after outsiders took it apart in public.",
+    "es": "Addy Osmani, de Anthropic, confirmó en X el 27 de diciembre que un chequeo de dispositivo presente en «algunas» cuentas de Claude Desktop era una prueba contra granjas de cuentas y la reventa de acceso, que no leía chats y que quedó apagado. El módulo, umber-finch.bin, había aparecido el 15 de diciembre cifrado: se abría con una clave del servidor unos 30 segundos después de iniciar sesión, como máximo una vez al día por cuenta, y sin ningún interruptor visible para el usuario. La ingeniería inversa publicada el 24 y 25 de diciembre lo ejecutó sin conexión y encontró 153 consultas nativas y un informe de 136 campos. La cautela es esencial: eso muestra la capacidad del módulo, no qué recibió Anthropic de cuentas reales; no consta cuántas cuentas participaron ni qué pasará con los datos recogidos. El parche del 28 de diciembre ya no incluye el archivo. Importa porque un laboratorio que vende confianza probó en silencio una atestación de dispositivo sin opción visible de exclusión, y solo lo explicó después de que terceros lo desmontaran en público."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "Anthropic confirmed that an encrypted module in some Claude Desktop accounts was a test against account farms, did not read chats, and is now off. How many accounts, and what happens to the data, is unknown.",
+    "es": "Anthropic confirmó que un módulo cifrado en algunas cuentas de Claude Desktop era una prueba contra granjas de cuentas, que no leía chats y que ya está apagado. No consta cuántas cuentas ni qué pasará con los datos."
+   },
+   "title": {
+    "en": "Anthropic Switches Off a Hidden Device Check in Claude Desktop",
+    "es": "Anthropic apaga un chequeo oculto de dispositivo en Claude Desktop"
+   }
+  },
+  {
+   "body": {
+    "en": "Mistral confirmed on December 27 that a third party gained unauthorized access to a limited number of temporary sandboxes of its Vibe assistant created on November 3 and 4, 2026, and that it notified affected users on December 24. Those environments could contain GitHub code, uploaded files, session history, and credentials or API keys. The company says it contained the incident within hours, but admits it cannot determine what was in each environment or what was copied; data theft has not been established. It recommended revoking and replacing credentials. As of December 27, the number of victims, the volume affected, and the origin of the intrusion were still unknown, with at least one notification reported in Spain. It matters because it is a blow to Europe's flagship AI company and because it exposes a structural risk: the environments where agents work concentrate confidential code and tokens with access to other systems in a single place, so one intrusion can open many doors at once.",
+    "es": "Mistral confirmó el 27 de diciembre que un tercero accedió sin autorización a un número limitado de sandboxes temporales de su asistente Vibe creados el 3 y 4 de noviembre de 2026, y que notificó a los usuarios afectados el 24 de diciembre. Esos entornos podían contener código de GitHub, archivos subidos, historial de sesiones y credenciales o claves API. La empresa dice que contuvo el incidente en horas, pero admite que no puede determinar qué había en cada entorno ni qué fue copiado; el robo de datos no se ha establecido. Recomendó revocar y reemplazar las credenciales. Al 27 de diciembre seguían sin conocerse el número de víctimas, el volumen afectado y el origen de la intrusión, y constaba al menos una notificación en España. Importa porque es un golpe para el referente europeo de la inteligencia artificial y porque expone un riesgo estructural: los entornos donde trabajan los agentes concentran, en un solo lugar, código confidencial y tokens con acceso a otros sistemas, de modo que una sola intrusión puede abrir muchas puertas a la vez."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "Mistral confirmed a third party accessed temporary Vibe sandboxes created on November 3 and 4, which could hold code, files and API keys. It cannot determine what was inside or what was copied.",
+    "es": "Mistral confirmó que un tercero accedió a sandboxes temporales de Vibe creados el 3 y 4 de noviembre, que podían contener código, archivos y claves API. No puede determinar qué había ni qué fue copiado."
+   },
+   "title": {
+    "en": "Mistral Confirms an Intrusion Into Its Vibe Assistant's Environments",
+    "es": "Mistral confirma una intrusión en los entornos de su asistente Vibe"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "Europa se niega a ceder la carrera por los modelos frontera",
+    "en": "Europe refuses to abandon the frontier-model race"
+   },
+   "summary": {
+    "es": "La Comisión Europea afirma que competir en modelos frontera es más urgente que nunca. Europa suma solo 2 frente a 59 de Estados Unidos y 35 de China, y acelera un modelo abierto en sus 24 lenguas.",
+    "en": "The European Commission says competing in frontier models is more urgent than ever. Europe has just 2 against 59 in the United States and 35 in China, and is accelerating an open model in its 24 languages."
+   },
+   "body": {
+    "es": "Henna Virkkunen, vicepresidenta ejecutiva de la Comisión Europea para Soberanía Tecnológica, declaró al Financial Times el 27 de diciembre que la urgencia de competir en modelos frontera es mayor que nunca y que Europa debe acelerar los suyos para no depender de terceros. Las cifras de la Comisión citadas el 26 de diciembre ilustran la brecha: Europa cuenta con 2 modelos frontera, frente a 59 de Estados Unidos y 35 de China, además de concentrar entre el 7% y el 8% de la inversión mundial en inteligencia artificial y menos del 8% de la capacidad de cómputo. La definición de «frontera» condiciona el recuento, pero Bruselas ya no quiere limitarse a aplicar la IA en industria, energía o agricultura y repetir la dependencia de la nube. Su apuesta visible es el consorcio EUROPA, liderado por la italiana Domyn junto a Fraunhofer IAIS e IIS y seleccionado en junio de 2026, para crear un modelo abierto de más de 400.000 millones de parámetros en las 24 lenguas oficiales de la Unión Europea. Domyn describe un entrenamiento de unos 952.000 millones de parámetros en el superordenador JUPITER, en Jülich, Alemania, con versión inicial en pocos meses y la completa en el segundo semestre de 2027.",
+    "en": "Henna Virkkunen, the European Commission's executive vice-president for technological sovereignty, told the Financial Times, in a report published on December 27, that the urgency of competing in frontier models is greater than ever and that Europe must accelerate its own to avoid depending on others. Commission figures cited on December 26 illustrate the gap: Europe has 2 frontier models, compared with 59 in the United States and 35 in China, while accounting for 7% to 8% of global AI investment and less than 8% of computing capacity. How “frontier” is defined shapes that count, but the political message is clear. Brussels no longer wants to confine itself to applying AI in industry, energy or agriculture and repeat the dependence experienced with cloud computing. Its visible bet is the EUROPA consortium, led by Italy's Domyn with Fraunhofer IAIS and IIS and selected in June 2026, to build an open model of more than 400 billion parameters in the European Union's 24 official languages. Domyn describes training of about 952 billion parameters on the JUPITER supercomputer in Jülich, Germany, with an initial version within a few months and the full one in the second half of 2027."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "SK hynix adelanta la producción de memoria HBM4E y Samsung pone reparos",
+    "en": "SK hynix brings HBM4E production forward as Samsung pushes back"
+   },
+   "summary": {
+    "es": "SK hynix anunció la producción en masa temprana de HBM4E de 8 capas y 32 GB para clientes globales. Samsung advierte de que fabricar para calificación no equivale a producción comercial por pedidos.",
+    "en": "SK hynix announced early mass production of 8-layer, 32 GB HBM4E for global customers. Samsung warns that making chips for qualification is not the same as order-based commercial production."
+   },
+   "body": {
+    "es": "SK hynix anunció el 27 de diciembre la producción en masa temprana de su memoria HBM4E de 8 capas y 32 GB, la séptima generación de memoria de alto ancho de banda. Según la empresa, supera los 16 Gbps por pin y mejora la eficiencia energética en más del 20% respecto a HBM4. Kim Ju-seon, presidente de AI Infra, afirmó que suministrarán grandes volúmenes para verificación a múltiples clientes globales. Samsung, sin embargo, objeta que producir para calificación no equivale a una producción comercial basada en pedidos, una distinción clave para interpretar el anuncio. Una fuente industrial citada sostiene que Samsung completó en octubre la certificación de calidad de Nvidia con HBM4E de 12 capas, y que Rubin Ultra, la plataforma de Nvidia que usará HBM4E, llegaría en el segundo semestre de 2027. La disputa importa porque la memoria HBM es uno de los cuellos de botella de los aceleradores de inteligencia artificial: sin ella, no hay rendimiento que valga. Que un fabricante produzca antes de la certificación final muestra la presión por asegurar suministro y posición, aunque también el riesgo de anunciar como ventaja lo que aún es, en buena parte, una fase de validación.",
+    "en": "SK hynix announced on December 27 the early mass production of its 8-layer, 32 GB HBM4E memory, the seventh generation of high-bandwidth memory. According to the company, it exceeds 16 Gbps per pin and improves energy efficiency by more than 20% over HBM4. Kim Ju-seon, president of AI Infra, said it would supply large volumes for verification to multiple global customers. Samsung, however, objects that producing for qualification is not equivalent to order-based commercial production, a key distinction for interpreting the announcement. A cited industry source says Samsung completed Nvidia quality certification in October with 12-layer HBM4E, and that Rubin Ultra, Nvidia's platform that will use HBM4E, would arrive in the second half of 2027. The dispute matters because HBM memory is one of the bottlenecks for AI accelerators: without it, performance gains count for little. A manufacturer producing ahead of final certification shows the pressure to secure supply and position, but also the risk of presenting as an advantage what is still, in large part, a validation phase."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "Ant Group fusiona diez especialistas en un solo modelo abierto",
+    "en": "Ant Group merges ten specialists into a single open model"
+   },
+   "summary": {
+    "es": "inclusionAI, de Ant Group, publicó Uni-Merge, que combina diez especialistas derivados de Qwen4-35B-A3B sin reentrenamiento. Sus cifras, autodeclaradas, elevan el promedio en 19 pruebas de 75,13 a 77,64.",
+    "en": "Ant Group's inclusionAI released Uni-Merge, combining ten specialists derived from Qwen4-35B-A3B without retraining. Its self-reported figures lift the average across 19 benchmarks from 75.13 to 77.64."
+   },
+   "body": {
+    "es": "inclusionAI, el laboratorio de Ant Group, publicó el 27 de diciembre en Hugging Face Uni-Merge-Qwen4-35B-A3B-General-10in1 bajo licencia Apache 2.0. El modelo fusiona diez especialistas derivados de Qwen4-35B-A3B, de Alibaba: tres ajustes finos completos en BF16 y siete adaptadores LoRA o quirúrgicos. La combinación usa CalibFlow, método descrito en un artículo del 23 de diciembre, sin reentrenamiento ni sobrecosto de inferencia declarado. Las cifras son autodeclaradas y carecen de verificación independiente: el promedio en 19 bancos de pruebas subiría de 75,13 a 77,64, con SecEval de 60,6 a 78,0, C-Eval de 59,8 a 76,1, MATH-500 de 79,6 a 83,0 y HumanEval+ de 87,8 a 90,9. La publicación incluye además versiones GGUF Q8_0 y Q4_K_M, pensadas para ejecución local. La idea importa menos por el récord concreto, aún por contrastar, que por la vía que abre: componer capacidades ya entrenadas reutilizando el ecosistema abierto de Qwen resulta mucho más barato que entrenar un modelo nuevo desde cero, y convierte la fusión de especialistas en una estrategia práctica para quien no puede pagar el entrenamiento completo.",
+    "en": "inclusionAI, Ant Group's lab, published Uni-Merge-Qwen4-35B-A3B-General-10in1 on Hugging Face on December 27 under the Apache 2.0 license. The model merges ten specialists derived from Alibaba's Qwen4-35B-A3B: three full BF16 fine-tunes and seven LoRA or surgical adapters. The combination uses CalibFlow, a method described in a December 23 paper, with no retraining or declared inference overhead. The figures are self-reported and lack independent verification: the average across 19 benchmarks would rise from 75.13 to 77.64, with SecEval from 60.6 to 78.0, C-Eval from 59.8 to 76.1, MATH-500 from 79.6 to 83.0 and HumanEval+ from 87.8 to 90.9. The release also includes GGUF Q8_0 and Q4_K_M versions, intended for local execution. The idea matters less for the specific record, still to be checked, than for the path it opens: composing already trained capabilities by reusing Qwen's open ecosystem is far cheaper than training a new model from scratch, and turns specialist merging into a practical strategy for those who cannot afford full training."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "DeepSeek lleva la competencia a la capa diaria de los agentes de código",
+    "en": "DeepSeek takes the fight to the daily layer of coding agents"
+   },
+   "summary": {
+    "es": "DeepSeek Harness 0.4.0-rc.1, aún en vista previa para desarrolladores, añade búsqueda completa en sesiones, modelos auxiliares por tarea e importación de servidores MCP desde herramientas rivales.",
+    "en": "DeepSeek Harness 0.4.0-rc.1, still in developer preview, adds full-text session search, per-task auxiliary models and MCP server imports from rival coding tools, lowering the cost of switching platforms."
+   },
+   "body": {
+    "es": "DeepSeek publicó el 27 de diciembre, hora de Beijing, la primera versión candidata de la serie 0.4 de Harness, la 0.4.0-rc.1, como prerelease en GitHub. No es una versión estable: el producto sigue en vista previa para desarrolladores y aún puede introducir cambios incompatibles, una cautela importante para quien lo integre en su flujo diario. Las novedades apuntan al uso cotidiano de los agentes de código. Incorpora búsqueda de texto completo en las sesiones, incluidos títulos, mensajes, razonamiento y llamadas a herramientas; modelos auxiliares separados por tarea para títulos, traducción, línea de tiempo y revisión automática; y espacios de trabajo con múltiples carpetas locales. También permite importar servidores MCP desde Kimi Code, ZCode y Antigravity. Ese último detalle resume el giro: DeepSeek ya no compite solo en precio por token, sino en la capa de ejecución diaria donde los programadores organizan sesiones, herramientas y contexto. Importar las configuraciones de rivales reduce el costo de cambiarse y convierte la compatibilidad en un arma comercial, incluso mientras el producto madura en abierto.",
+    "en": "DeepSeek published on December 27, Beijing time, the first release candidate of the Harness 0.4 series, version 0.4.0-rc.1, as a GitHub prerelease. It is not a stable release: the product remains in developer preview and can still introduce breaking changes, an important caution for anyone integrating it into a daily workflow. The new features target the everyday use of coding agents. It adds full-text search across sessions, including titles, messages, reasoning and tool calls; separate auxiliary models per task for titles, translation, timelines and automatic review; and workspaces with multiple local folders. It also allows importing MCP servers from Kimi Code, ZCode and Antigravity. That last detail sums up the shift: DeepSeek no longer competes only on price per token, but on the daily execution layer where programmers organize sessions, tools and context. Importing rivals' configurations lowers switching costs and turns compatibility into a commercial weapon, even as the product matures in the open."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "Los modelos chinos concentran dos tercios del tráfico de OpenRouter",
+    "en": "Chinese models take two-thirds of OpenRouter traffic"
+   },
+   "summary": {
+    "es": "En la semana del 21 al 27 de diciembre, OpenRouter procesó 280 billones de tokens: el 65,4% correspondió a modelos chinos y el 6,85% a estadounidenses, con DeepSeek ocupando tres de los cuatro primeros puestos.",
+    "en": "In the week of December 21-27, OpenRouter processed 280 trillion tokens: 65.4% went to Chinese models and 6.85% to American ones, with DeepSeek holding three of the top four spots."
+   },
+   "body": {
+    "es": "Los datos de OpenRouter de la semana del 21 al 27 de diciembre, publicados el 28, muestran un total de 280 billones de tokens, un 9,09% menos que la semana anterior. Los modelos chinos sumaron 183,12 billones, el 65,4%, frente a 19,18 billones de los estadounidenses, el 6,85%: China lidera por trigésima quinta semana seguida, con unas 9,5 veces el volumen de Estados Unidos. Cuatro de los cinco modelos más usados fueron chinos. DeepSeek V4.1 Flash 1214 repitió en primer lugar por segunda semana con 118 billones, un 7% más; V4.1 Flash 1017 fue segundo con 29,1 billones, un 42% menos; Tencent Hy4.1 Flash debutó tercero con 13,9 billones tras liberarse el 24 de diciembre; y otro DeepSeek V4.1 Flash quedó cuarto con 10,4 billones. Los tres DeepSeek sumaron 157,5 billones, el 56,25% de la plataforma, mientras GPT-6 Luna, quinto con 7,69 billones, fue el único estadounidense entre los cinco primeros. OpenRouter solo cuenta su plataforma, no API directas, aplicaciones como ChatGPT o Gemini ni despliegues empresariales: no equivale a cuota global ni a capacidad técnica. Aun así, en el uso abierto y agregado, el volumen chino domina aunque Estados Unidos lidere los modelos frontera cerrados.",
+    "en": "OpenRouter data for the week of December 21-27, published on the 28th, show a total of 280 trillion tokens, down 9.09% from the previous week. Chinese models accounted for 183.12 trillion, or 65.4%, against 19.18 trillion for American ones, or 6.85%: China leads for the thirty-fifth consecutive week, with about 9.5 times the volume of the United States. Four of the five most-used models were Chinese. DeepSeek V4.1 Flash 1214 stayed first for a second week with 118 trillion, up 7%; V4.1 Flash 1017 was second with 29.1 trillion, down 42%; Tencent Hy4.1 Flash debuted third with 13.9 trillion after its December 24 release; and another DeepSeek V4.1 Flash ranked fourth with 10.4 trillion. The three DeepSeek models totaled 157.5 trillion, 56.25% of the platform, while GPT-6 Luna, fifth with 7.69 trillion, was the only American model in the top five. The caveat is essential: OpenRouter counts only traffic through its platform, not direct APIs, apps such as ChatGPT or Gemini, or enterprise deployments, so it does not equal global share or technical capability. Even so, in open, aggregated use, Chinese volume dominates while the United States leads in closed frontier models."
+   }
+  },
+  {
+   "body": {
+    "en": "Caixin reported on December 26, citing industry sources, that attackers using AI tools breached settlement accounts linked to more than 50 Chinese third-party payment institutions, with the latest wave on the night of December 24. They entered through vulnerabilities in companies' ERP and office-automation systems, modified code and sent unauthorized transfer orders to banks over direct company-to-bank links, most of them running software from Kingdee and Yonyou. One company reportedly lost several million yuan, hundreds of thousands of dollars, through the interface of an agent of a Shanghai payment firm, described as a 'fourth party.' Caixin presents it as mainland China's first case in a global wave of AI-assisted attacks on financial systems since late September. Caution is warranted: there is no technical detail on what the AI actually did, no official confirmation of the scale or losses, and no named victim, bank or vendor has confirmed it; another outlet links incidents to a Microsoft .NET flaw patched on December 8. Even so, the case points to the vulnerable link: enterprise software, intermediaries and banking rails wired together.",
+    "es": "Caixin informó el 26 de diciembre, citando fuentes del sector, que atacantes con herramientas de IA vulneraron cuentas de liquidación vinculadas a más de 50 instituciones chinas de pago de terceros, con la última oleada la noche del 24 de diciembre. Entraron por vulnerabilidades en sistemas ERP y de automatización de oficina, modificaron código y enviaron transferencias no autorizadas a los bancos por enlaces directos empresa-banco, la mayoría con software de Kingdee y Yonyou. Una empresa habría perdido varios millones de yuanes, cientos de miles de dólares, a través de la interfaz de un agente de una firma de pagos de Shanghái, una «cuarta parte». Caixin lo presenta como el primer caso en China continental de una oleada mundial de ataques asistidos por IA contra sistemas financieros desde fines de septiembre. No hay detalle técnico de qué hizo la IA, ni confirmación oficial de escala o pérdidas, y ninguna víctima, banco o proveedor nombrado lo confirmó; otro medio vincula incidentes a un fallo de .NET de Microsoft parcheado el 8 de diciembre. Aun así, el caso apunta al eslabón vulnerable: software empresarial, intermediarios y rieles bancarios conectados entre sí."
+   },
+   "date": "2026-12-24",
+   "summary": {
+    "en": "Caixin reported a wave peaking on the night of December 24 that entered through enterprise software and sent unauthorized transfers to banks over direct company-to-bank links in China.",
+    "es": "Caixin reportó una oleada, con pico la noche del 24 de diciembre, que entró por software empresarial y envió transferencias no autorizadas a bancos por enlaces directos empresa-banco."
+   },
+   "title": {
+    "en": "AI-assisted attackers breach settlement accounts at more than 50 Chinese payment firms",
+    "es": "Atacantes con IA vulneran cuentas de liquidación de más de 50 firmas de pago chinas"
+   }
+  },
+  {
+   "body": {
+    "en": "The China Center for Information Industry Development (CCID), in its 2027 outlook published on December 26 and carried by Xinhua on the 27th, estimates that Chinese humanoid robot production in 2026 will exceed 100,000 units, more than 90% of global shipments. It is a projection, not a census. The first half already counted more than 400 complete models and over 40,000 units produced, and from January to September nearly 17,000 intelligent biomimetic robots were exported for 1,417 million yuan, about 200 million dollars. CCID itself warns, however, that research and education, exhibition and government demonstrations predominate, with low real operational penetration. It places manufacturing and warehouse logistics as the first profitable uses in 2027 and broad commercialization only after 2030. What China dominates today is volume and the supply chain, not yet paid productive deployment, and definitions of what counts as a humanoid differ among those keeping score.",
+    "es": "El China Center for Information Industry Development (CCID), en su perspectiva para 2027 publicada el 26 de diciembre y difundida por Xinhua el 27, estima que la producción china de robots humanoides en 2026 superará las 100.000 unidades, más del 90% de los envíos globales. Es una proyección, no un censo. En el primer semestre ya se contaban más de 400 modelos completos y más de 40.000 unidades producidas, y entre enero y septiembre se exportaron casi 17.000 robots biomiméticos inteligentes por 1.417 millones de yuanes, unos 200 millones de dólares. El propio CCID advierte, sin embargo, que predominan la investigación y la educación, la exhibición y las demostraciones gubernamentales, con una baja penetración operativa real. Sitúa la manufactura y la logística de almacenes como los primeros usos rentables en 2027 y la comercialización amplia recién después de 2030. Lo que China domina hoy es el volumen y la cadena de suministro, no todavía el despliegue productivo pagado, y las definiciones de qué cuenta como humanoide difieren entre quienes llevan las cuentas."
+   },
+   "date": "2026-12-26",
+   "summary": {
+    "en": "CCID estimates more than 100,000 humanoids produced in China in 2026 and over 90% of global shipments, while admitting research, display and demonstrations still predominate. It is a projection, not a census.",
+    "es": "El CCID estima más de 100.000 humanoides producidos en China en 2026 y más del 90% de los envíos globales, aunque admite que predominan investigación, exhibición y demostraciones. Es una proyección, no un censo."
+   },
+   "title": {
+    "en": "China may top 100,000 humanoids in 2026, yet almost none do real work",
+    "es": "China superaría los 100.000 humanoides en 2026, pero casi ninguno trabaja de verdad"
+   }
+  },
+  {
+   "body": {
+    "en": "Yasuhiko Hashimoto, chief executive of Kawasaki Heavy Industries, told the Financial Times, in an interview published on December 27, that humanoid robots are 'almost meaningless' for mass production and that there is 'not a single example' of one doing real mass-production work. His argument is an engineering one: a specialized machine will always outperform a general-purpose body at a repetitive task, and demonstrations of dancing humanoids make people assume they can do everything. The criticism carries weight because of who signs it: Kawasaki built Japan's first domestic industrial robot in 1969 and since 2015 has developed Kaleido, a humanoid intended for disasters and possibly varied maintenance, not factory lines. The data partly back him: Counterpoint counted more than 22,000 humanoids shipped in the first half of 2026, of which only about 13% went to manufacturing. It is the skeptical voice of Japan, the world's largest producer of industrial robots, and it shifts the debate from demonstrations to reliable, profitable work.",
+    "es": "Yasuhiko Hashimoto, director ejecutivo de Kawasaki Heavy Industries, dijo al Financial Times, en una entrevista publicada el 27 de diciembre, que los robots humanoides son «casi sin sentido» para la producción en masa y que no existe «ni un solo ejemplo» de uno haciendo trabajo real de producción masiva. Su argumento es de ingeniería: una máquina especializada siempre superará a un cuerpo de propósito general en una tarea repetitiva, y las demostraciones de humanoides bailando hacen suponer que pueden hacerlo todo. La crítica pesa por quién la firma: Kawasaki fabricó el primer robot industrial doméstico de Japón en 1969 y desde 2015 desarrolla Kaleido, un humanoide pensado para desastres y posible mantenimiento variado, no para líneas de fábrica. Los datos le dan parte de razón: Counterpoint contó más de 22.000 humanoides enviados en el primer semestre de 2026, de los cuales solo alrededor del 13% fue a manufactura. Es la voz escéptica de Japón, el mayor productor mundial de robots industriales, y desplaza el debate desde las demostraciones hacia el trabajo fiable y rentable."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "Yasuhiko Hashimoto told the Financial Times there is not a single example of a humanoid doing real mass-production work and that a specialized machine will always beat it. in a December 27 interview.",
+    "es": "Yasuhiko Hashimoto dijo al Financial Times que no existe ni un solo ejemplo de un humanoide en trabajo real de producción masiva y que una máquina especializada siempre lo superará."
+   },
+   "title": {
+    "en": "Kawasaki's CEO calls humanoids 'almost meaningless' for mass production",
+    "es": "El CEO de Kawasaki califica los humanoides de «casi sin sentido» para producir en masa"
+   }
+  },
+  {
+   "body": {
+    "en": "BYD and Horizon Robotics signed a five-year strategic framework on December 25, disclosed on the 27th in Hong Kong, covering intelligent driving, smart cabins, automotive semiconductors and embodied intelligence, that is, robotics. A BYD subsidiary would subscribe for 113,405,059 new class B shares at HK$3.439 each, about HK$390 million, roughly US$49.8 million, with 92,857,142 warrants at HK$4.20 that raise the potential total to about HK$780 million. The deal still requires approval from Horizon's shareholders and a Hong Kong listing, and the framework is not legally binding except on term, confidentiality and governing law: each project will need its own agreement. The deeper reading is that the chip and model stack of Chinese electric vehicles is being redirected toward physical machines. BYD secures supply and Horizon gains a top-tier anchor customer. That is the strategic bet behind the headline figures.",
+    "es": "BYD y Horizon Robotics firmaron el 25 de diciembre un marco estratégico de cinco años, divulgado el 27 en Hong Kong, que abarca conducción inteligente, cabinas inteligentes, semiconductores automotrices e inteligencia encarnada, es decir, robótica. Una filial de BYD suscribiría 113.405.059 acciones nuevas de clase B a 3,439 dólares de Hong Kong cada una, unos 390 millones de dólares de Hong Kong, cerca de 49,8 millones de dólares, con 92.857.142 warrants a 4,20 dólares de Hong Kong que elevan el total potencial a unos 780 millones de dólares de Hong Kong. La operación aún requiere la aprobación de los accionistas de Horizon y la cotización en Hong Kong, y el marco no es jurídicamente vinculante salvo en plazo, confidencialidad y ley aplicable: cada proyecto necesitará su propio acuerdo. La lectura de fondo es que la pila de chips y modelos de los vehículos eléctricos chinos se redirige hacia las máquinas físicas. BYD asegura suministro y Horizon gana un cliente ancla de primer nivel."
+   },
+   "date": "2026-12-27",
+   "summary": {
+    "en": "The framework, signed on December 25 and disclosed on the 27th, covers intelligent driving, cabins, semiconductors and embodied intelligence, with a share subscription of about HK$390 million.",
+    "es": "El marco, firmado el 25 de diciembre, cubre conducción inteligente, cabinas, semiconductores e inteligencia encarnada, con una suscripción de acciones de unos 390 millones de dólares de Hong Kong."
+   },
+   "title": {
+    "en": "BYD and Horizon Robotics seal a five-year alliance from cars to robots",
+    "es": "BYD y Horizon Robotics sellan una alianza de cinco años que va del auto al robot"
+   }
+  },
+  {
+   "body": {
+    "en": "A YouGov survey published by The Guardian on December 26 in Denmark, France, Germany, Italy, the United Kingdom and the United States found that between 62% and 80% of respondents have little or no confidence that artificial intelligence companies will develop it responsibly. Distrust in governments to regulate it sits in the same range, from 62% to 80%: the United Kingdom 80%, France 76%, Germany 74%, Italy and the United States 64% and Denmark 62%. In every country, majorities of 54% to 61% want development slowed without stopping it. Pessimism about the social impact, at 39% to 53%, comfortably outweighs optimism, at 17% to 24%, and between 20% and 32% rank AI among the three most likely causes of human extinction, roughly double the share a year earlier. Caveats apply: as of December 27 the full tables and sample sizes were not available, and the charts indicate fieldwork from November 13 to 25 while the text speaks of December. The 2027 regulatory debate begins, in any case, with a public that distrusts companies and regulators at the same time.",
+    "es": "Una encuesta de YouGov publicada por The Guardian el 26 de diciembre en Dinamarca, Francia, Alemania, Italia, Reino Unido y Estados Unidos encontró que entre el 62% y el 80% de los consultados tiene poca o ninguna confianza en que las empresas de inteligencia artificial la desarrollen de forma responsable. La desconfianza hacia los gobiernos para regularla se mueve en el mismo rango, del 62% al 80%: Reino Unido 80%, Francia 76%, Alemania 74%, Italia y Estados Unidos 64% y Dinamarca 62%. En cada país, mayorías de entre el 54% y el 61% quieren ralentizar el desarrollo sin detenerlo. El pesimismo sobre el impacto social, de 39% a 53%, supera con holgura al optimismo, de 17% a 24%, y entre el 20% y el 32% sitúa la IA entre las tres causas más probables de extinción humana, cerca del doble que un año antes. Hay cautelas: al 27 de diciembre no estaban disponibles las tablas completas ni los tamaños muestrales, y los gráficos indican trabajo de campo del 13 al 25 de noviembre mientras el texto habla de diciembre. El debate regulatorio de 2027 arranca, en todo caso, con un público que desconfía de empresas y reguladores a la vez."
+   },
+   "date": "2026-12-26",
+   "summary": {
+    "en": "A YouGov survey across six countries found 62% to 80% distrust in AI companies and in regulators alike, with majorities in every country wanting development slowed but not stopped.",
+    "es": "Una encuesta de YouGov en seis países halló entre 62% y 80% de desconfianza en las empresas de IA y en los reguladores, y mayorías que quieren ralentizar el desarrollo sin detenerlo del todo."
+   },
+   "title": {
+    "en": "Six countries distrust both AI companies and the governments meant to regulate them",
+    "es": "Seis países desconfían a la vez de las empresas de IA y de los gobiernos que deben regularlas"
+   }
+  }
+ ]
+}
