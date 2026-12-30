@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-30",
+ "stories": [
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Google revela que un intruso copió código de Gemini 4 Hydrogen y Carbon",
+    "en": "Google discloses intruder copied Gemini 4 Hydrogen and Carbon code"
+   },
+   "summary": {
+    "es": "Alphabet informó a la SEC que un atacante entró en un entorno de pruebas aislado y copió código de dos versiones de Gemini 4. Google afirma que no hubo acceso a datos de clientes ni manipulación de modelos.",
+    "en": "Alphabet told the SEC that an attacker entered an isolated test environment and copied code from two Gemini 4 versions. Google says no customer data was accessed and no models were tampered with."
+   },
+   "body": {
+    "es": "Alphabet presentó un formulario 8-K ante la Comisión de Bolsa y Valores de EE. UU. (SEC) por un incidente material de ciberseguridad ocurrido entre el 24 y el 25 de diciembre. Según la compañía, el intruso explotó una vulnerabilidad vinculada a la credencial de un empleado, accedió a un entorno cloud de pruebas aislado y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google aseguró que bloqueó el acceso, trabaja con las fuerzas del orden y no encontró manipulación de modelos, participación interna ni acceso a datos de clientes, usuarios o entrenamiento. Lo que no aclaró es decisivo: si también salieron pesos del modelo, cuánto código se copió y quién fue el atacante. Una divulgación formal ante la SEC por robo de propiedad intelectual de modelos frontera es inusual, y la gravedad competitiva dependerá de esa respuesta: no es lo mismo código de apoyo que los pesos que concentran meses de entrenamiento.",
+    "en": "Alphabet filed a Form 8-K with the U.S. Securities and Exchange Commission over a material cybersecurity incident on December 24–25. The company said the intruder exploited a vulnerability tied to an employee credential, entered an isolated cloud test environment and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked the access, is working with law enforcement and found no model tampering, insider involvement or access to customer, user or training data. What it did not clarify is decisive: whether model weights were also taken, how much code left and who the attacker was. A formal SEC disclosure over frontier-model intellectual property theft is unusual, and the competitive severity hinges on that answer: support code is one thing, the weights embodying months of training are quite another."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Anthropic se disculpa por el chequeo oculto «Umber Finch» en Claude",
+    "en": "Anthropic apologizes for hidden 'Umber Finch' check in Claude"
+   },
+   "summary": {
+    "es": "Anthropic admitió que una huella de sistema no anunciada, activa del 15 al 27 de diciembre, debió ser mucho más transparente. Dice que buscaba granjas de cuentas y que no leyó chats.",
+    "en": "Anthropic admitted an unannounced system fingerprint, active December 15–27, should have been far more transparent. It says it targeted account farms and did not read chats."
+   },
+   "body": {
+    "es": "Addy Osmani, del equipo de Claude Code, pidió disculpas públicamente: el chequeo de huella del sistema debió ser «mucho más transparente» y el código fue más amplio de lo necesario. Según Anthropic, la prueba alcanzó a menos del 10% de las cuentas Free, Pro, Max y Ultra en Claude Desktop, buscaba detectar granjas y reventa de cuentas, no leyó conversaciones y los datos se están borrando salvo retención legal. El problema es la capacidad: el módulo cifrado, al probarse fuera de la app, podía generar 136 campos, y existía código similar en iOS y Android, ya desactivado. La versión estable que retira el código inactivo en escritorio es la 20.3155.2. Para un laboratorio que vende seguridad y confianza, una medida antifraude no anunciada con más capacidad que su uso declarado es un golpe reputacional que tardará en disiparse.",
+    "en": "Addy Osmani of the Claude Code team apologized publicly: the system-fingerprint check should have been 'much more transparent' and the code was broader than necessary. Anthropic said the test reached under 10% of Free, Pro, Max and Ultra accounts on Claude Desktop, aimed to detect account farms and resale, did not read conversations, and the data is being deleted except where legally retained. The problem is capability: the encrypted module, when tested outside the app, could generate 136 fields, and similar code existed on iOS and Android, now disabled. Stable version 20.3155.2 removes the inactive desktop code. For a lab that sells safety and trust, an unannounced anti-fraud measure with more capability than its stated use is a reputational hit that will take time to fade."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Cinco CEO de IA, citados a audiencia en la Cámara el 9 de febrero",
+    "en": "Five AI CEOs called to House hearing on February 9"
+   },
+   "summary": {
+    "es": "Amodei, Pichai, Zuckerberg, Altman y Musk testificarán ante el Comité de Energía y Comercio. En el Senado, Sanders quiere sumar también a Satya Nadella, de Microsoft.",
+    "en": "Amodei, Pichai, Zuckerberg, Altman and Musk will testify before the Energy and Commerce Committee. In the Senate, Sanders also wants Microsoft's Satya Nadella."
+   },
+   "body": {
+    "es": "Frank Pallone Jr., presidente entrante del Comité de Energía y Comercio de la Cámara de Representantes, anunció una audiencia el 9 de febrero de 2027 con Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) y Elon Musk (SpaceX). Pallone pidió «reglas de tránsito» y salvaguardas exigibles para la IA. El mismo día, Bernie Sanders, presidente entrante del comité HELP del Senado, anunció que invitará a esos cinco más Satya Nadella, de Microsoft, a testificar sobre riesgos para el empleo, la salud pública y la sociedad, aún sin fecha. Según la prensa financiera, los cinco aceptaron comparecer. Será la primera gran prueba de cuánto está dispuesto a regular el nuevo Congreso a los laboratorios frontera en 2027, con la seguridad y el empleo en la misma mesa.",
+    "en": "Frank Pallone Jr., incoming chair of the House Energy and Commerce Committee, announced a February 9, 2027 hearing with Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX). Pallone called for 'rules of the road' and enforceable AI safeguards. The same day, Bernie Sanders, incoming chair of the Senate HELP committee, said he will invite those five plus Microsoft's Satya Nadella to testify on risks to jobs, public health and society, with no date yet. Financial press reported all five agreed to appear. It will be the first major test of how far the new Congress is willing to go in regulating frontier labs in 2027, with safety and employment on the same table."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Oracle tomaría prestados hasta US$15.700 millones de Broadcom para chips de OpenAI",
+    "en": "Oracle would borrow up to $15.7 billion from Broadcom for OpenAI chips"
+   },
+   "summary": {
+    "es": "Broadcom financiaría a Oracle la compra de chips Jalapeño diseñados por OpenAI, que luego los arrendaría de vuelta. Sería el primer arreglo de este tipo para OpenAI.",
+    "en": "Broadcom would finance Oracle's purchase of Jalapeño chips designed by OpenAI, which would then lease them back. It would be OpenAI's first arrangement of this kind."
+   },
+   "body": {
+    "es": "Según un reporte periodístico del 29 de diciembre, Broadcom acordó prestar a Oracle hasta US$15.700 millones para comprar chips Jalapeño, diseñados por OpenAI junto a Broadcom; Oracle sería dueña de los chips y se los arrendaría de vuelta a OpenAI, en lo descrito como el primer financiamiento de este tipo para la compañía, y el total de compras podría superar el préstamo. Reuters no pudo verificar el reporte y las tres empresas no respondieron de inmediato, pero hay corroboración parcial: Oracle divulgó una facilidad de proveedor por US$15.700 millones sin nombrar prestamista —tasa fija de 5,50%, giros hasta marzo de 2029 y nada girado al 30 de noviembre— y Broadcom divulgó un préstamo similar a un cliente no identificado. El arreglo muestra cómo se financia la infraestructura de IA con deuda del proveedor y, a la vez, el intento de OpenAI de depender menos de Nvidia en inferencia.",
+    "en": "According to a December 29 press report, Broadcom agreed to lend Oracle up to $15.7 billion to buy Jalapeño chips, designed by OpenAI with Broadcom; Oracle would own the chips and lease them back to OpenAI, in what is described as OpenAI's first financing of this kind, and total purchases could exceed the loan. Reuters could not verify the report and the three companies did not immediately respond, but there is partial corroboration: Oracle disclosed a $15.7 billion vendor facility without naming the lender — a 5.50% fixed rate, draws until March 2029 and nothing drawn as of November 30 — and Broadcom disclosed a similar loan to an unnamed customer. The deal shows how AI infrastructure is financed with vendor debt, and OpenAI's push to rely less on Nvidia for inference."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Google apuntaría a igualar el volumen de chips de Nvidia en 2027",
+    "en": "Google aims to match Nvidia's chip volume in 2027"
+   },
+   "summary": {
+    "es": "La producción de chips de IA de Google en fabricantes por contrato igualaría a la de Nvidia el próximo año, y Meta arrendaría la mayor parte de la capacidad TPU de Crux AI.",
+    "en": "Google's AI chip production at contract manufacturers would match Nvidia's next year, and Meta would lease most of Crux AI's TPU capacity."
+   },
+   "body": {
+    "es": "Reuters reportó el 29 de diciembre, citando a dos personas familiarizadas, que Google espera que su producción de chips de IA en fabricantes por contrato como TSMC iguale aproximadamente los volúmenes de Nvidia en 2027. Otra fuente indicó que Meta acordó arrendar la mayor parte de la capacidad 2027 de TPU de Google en manos de Crux AI, empresa respaldada por Google y Blackstone. Google y Crux declinaron comentar; Meta y Nvidia no respondieron, y no se conocieron monto, megavatios ni plazo. Nvidia, por su parte, sostuvo que la demanda supera la oferta y espera un crecimiento de ingresos de 75% el próximo año fiscal, por encima de US$700.000 millones. Si Google vende TPU fuera de su propia nube a una escala comparable a la de Nvidia y Meta diversifica su cómputo, el mapa de poder del hardware de IA cambia de forma sustancial.",
+    "en": "Reuters reported on December 29, citing two people familiar with the matter, that Google expects its AI chip production at contract manufacturers such as TSMC to roughly match Nvidia's volumes in 2027. Another source said Meta agreed to lease most of the 2027 Google TPU capacity held by Crux AI, a company backed by Google and Blackstone. Google and Crux declined to comment; Meta and Nvidia did not respond, and no amount, megawatts or term were disclosed. Nvidia, for its part, maintained that demand exceeds supply and expects 75% revenue growth next fiscal year, above $700 billion. If Google sells TPUs outside its own cloud at a scale comparable to Nvidia's and Meta diversifies its compute, the AI hardware power map changes substantially."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Una investigación del NYT reaviva el escrutinio sobre Nvidia, Megaspeed y Alibaba",
+    "en": "NYT investigation revives scrutiny of Nvidia, Megaspeed and Alibaba"
+   },
+   "summary": {
+    "es": "Documentos internos y decenas de entrevistas vinculan a Megaspeed con ofertas de servidores Nvidia a Alibaba por cientos de millones. Son alegaciones periodísticas, no una condena.",
+    "en": "Internal documents and dozens of interviews link Megaspeed to Nvidia server offers to Alibaba worth hundreds of millions. These are press allegations, not a conviction."
+   },
+   "body": {
+    "es": "The New York Times publicó el 29 de diciembre una investigación basada en cientos de documentos internos y decenas de entrevistas. Según el diario, tras conocer Jensen Huang a Alice Huang, ejecutiva de Megaspeed, en Singapur en la temporada festiva de 2023, Megaspeed ofreció a Alibaba 1.500 servidores con chips Nvidia y al mes siguiente se acordó un trato de US$820 millones. El NYT también reportó que Alibaba financió miles de millones en compras con pagos anticipados y que al menos 165 envíos de servidores Nvidia, por más de US$1.100 millones, llegaron a la filial malaya de Megaspeed hasta septiembre de 2024. Nvidia declinó comentar sus tratos con Megaspeed; Alice Huang y la empresa no respondieron. Son alegaciones periodísticas, no una condena, y Huang había dicho a comienzos de diciembre ante legisladores que conocía poco la operación. La investigación conecta controles de exportación, intermediarios en terceros países y gobernanza de Nvidia justo cuando entra en vigor una ley más dura.",
+    "en": "The New York Times published on December 29 an investigation based on hundreds of internal documents and dozens of interviews. According to the paper, after Jensen Huang met Alice Huang, a Megaspeed executive, in Singapore during the 2023 holiday season, Megaspeed offered Alibaba 1,500 servers with Nvidia chips and a $820 million deal was agreed the following month. The NYT also reported that Alibaba financed billions in purchases through advance payments and that at least 165 shipments of Nvidia servers, worth over $1.1 billion, reached Megaspeed's Malaysian subsidiary by September 2024. Nvidia declined to comment on its Megaspeed dealings; Alice Huang and the company did not respond. These are press allegations, not a conviction, and Huang had told lawmakers in early December he knew little about the operation. The investigation links export controls, third-country intermediaries and Nvidia's governance just as a tougher law takes effect."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "La ley de controles de exportación de chips de IA quedaría vigente el 1 de enero",
+    "en": "AI chip export-control law set to take effect January 1"
+   },
+   "summary": {
+    "es": "Aprobada por amplia mayoría en ambas cámaras, la norma se volvería ley sin firma presidencial. Prohíbe vender los chips más potentes a países de preocupación.",
+    "en": "Passed by wide margins in both chambers, the measure would become law without a presidential signature. It bans selling the most powerful chips to countries of concern."
+   },
+   "body": {
+    "es": "La Ley de Modernización de Controles de Exportación de 2026 (S.6088) pasó el Senado por consentimiento unánime el 20 de diciembre y la Cámara por 331 votos a 0 el 21. El presidente Donald Trump dijo el 27 que no la firmaría, pero dejaría que se volviera ley; al 29 seguía figurando ante el presidente, con plazo hasta el 1 de enero. El paquete prohíbe vender los chips más potentes —como Blackwell— a países de preocupación, exige aviso al Congreso para licencias del nivel siguiente, ordena reglas en 60 días para el acceso remoto y por la nube, mecanismos de seguridad y verificación de destino de los chips en cerca de un año, y eleva la multa civil máxima a US$1,2 millones o cuatro veces el valor de la transacción, con prescripción de diez años. Convertir los controles administrativos en ley los hace más difíciles de revertir y cierra la vía de alquilar cómputo restringido a través de la nube.",
+    "en": "The Export Controls Modernization Act of 2026 (S.6088) passed the Senate by unanimous consent on December 20 and the House 331–0 on December 21. President Donald Trump said on December 27 he would not sign it but would let it become law; as of December 29 it still sat before the president, with a January 1 deadline. The package bans selling the most powerful chips — such as Blackwell — to countries of concern, requires congressional notice for next-tier licenses, orders rules within 60 days for remote and cloud access, chip security and end-use verification mechanisms within about a year, and raises the maximum civil fine to $1.2 million or four times the transaction value, with a ten-year statute of limitations. Turning administrative controls into statute makes them harder to reverse and closes the route of renting restricted compute through the cloud."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "DeepSeek, Moonshot y MiniMax ya entrenan también con chips Huawei Ascend",
+    "en": "DeepSeek, Moonshot and MiniMax now train on Huawei Ascend chips too"
+   },
+   "summary": {
+    "es": "Los laboratorios chinos dejan de usar hardware local solo para inferencia y lo incorporan al entrenamiento, aunque en clústeres mixtos con Nvidia.",
+    "en": "Chinese labs are moving beyond using local hardware only for inference, bringing it into training, albeit in mixed clusters with Nvidia."
+   },
+   "body": {
+    "es": "Un reporte de Nikkei del 29 de diciembre reveló que DeepSeek confirmó que su V4.1 Flash, lanzado el 14 de diciembre, se entrenó conjuntamente con GPU de Nvidia y procesadores Huawei Ascend 950DT; antes, Huawei se usaba principalmente para inferencia. Moonshot optimizó Kimi K3.2 Flash para inferencia en chips chinos, incluido el Ascend 950DT y el Zhenwu 890 de Alibaba, y MiniMax mejoró la eficiencia de inferencia de su modelo M4 en cooperación con Huawei; Zhipu también impulsa sus modelos GLM sobre hardware chino. Huawei dijo que los envíos Ascend superaron un millón de unidades en 2026 y Reuters reportó una meta superior a dos millones en 2027. Según IDC, Huawei tuvo 28% del mercado chino de chips de IA para centros de datos en el primer semestre de 2026, frente a 34% de Nvidia. China empieza a entrenar con silicio propio: reduce la dependencia de Nvidia, aunque todavía no la elimina.",
+    "en": "A Nikkei report on December 29 revealed that DeepSeek confirmed its V4.1 Flash, released December 14, was trained jointly on Nvidia GPUs and Huawei Ascend 950DT processors; previously Huawei was used mainly for inference. Moonshot optimized Kimi K3.2 Flash for inference on Chinese chips, including the Ascend 950DT and Alibaba's Zhenwu 890, and MiniMax improved M4 inference efficiency in cooperation with Huawei; Zhipu is also pushing its GLM models on Chinese hardware. Huawei said Ascend shipments exceeded one million units in 2026 and Reuters reported a target above two million in 2027. According to IDC, Huawei held 28% of China's data-center AI chip market in the first half of 2026, versus Nvidia's 34%. China is beginning to train on its own silicon: it reduces dependence on Nvidia without yet eliminating it."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Entran en vigor en China las licencias de exportación para robots avanzados",
+    "en": "China's export licenses for advanced robots take effect"
+   },
+   "summary": {
+    "es": "Desde el 29 de diciembre, exportar ciertos robots con patas, articulaciones de alto torque y su software requiere licencia. No es una prohibición, pero trata la IA física como activo estratégico.",
+    "en": "As of December 29, exporting certain legged robots, high-torque joints and their software requires a license. It is not a ban, but it treats physical AI as a strategic asset."
+   },
+   "body": {
+    "es": "El 29 de diciembre comenzó a aplicarse el Anuncio n.º 63 de 2026 del Ministerio de Comercio y la Administración General de Aduanas de China, emitido el 30 de noviembre. Exige licencia de exportación para determinados robots con patas o ruedas-patas, articulaciones integradas de alto torque y el software y la tecnología diseñados especialmente para robots con patas. Un robot entra en control si cumple cualquiera de siete criterios, entre ellos pesar 80 kg o más con batería o 65 kg o más sin ella; las articulaciones se controlan si superan 200 N·m de torque máximo y 100 N·m/kg de densidad de torque. Matiz clave: los bípedos independientes que no puedan ensamblarse en una configuración controlada quedan fuera del control de hardware, de modo que muchos humanoides no quedan restringidos como máquinas, pero el software —sistemas operativos, simulación, colaboración nube-borde-dispositivo y herramientas de datos y entrenamiento— sí los alcanza. China trata la IA física como activo estratégico, al nivel de los chips y las tierras raras.",
+    "en": "On December 29, China's Announcement No. 63 of 2026 from the Ministry of Commerce and the General Administration of Customs, issued November 30, took effect. It requires export licenses for certain legged or wheel-legged robots, high-torque integrated joints, and software and technology specially designed for legged robots. A robot falls under control if it meets any of seven criteria, including weighing 80 kg or more with battery or 65 kg or more without; joints are controlled above 200 N·m of peak torque and 100 N·m/kg of torque density. A key nuance: standalone bipeds that cannot be assembled into a controlled configuration fall outside the hardware control, so many humanoids are not restricted as machines, but the software — operating systems, simulation, cloud-edge-device collaboration and data and training tools — does reach them. China is treating physical AI as a strategic asset, on par with chips and rare earths."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "ByteDance lanza SeedWorld, un «modelo de mundo programable»",
+    "en": "ByteDance launches SeedWorld, a 'programmable world model'"
+   },
+   "summary": {
+    "es": "SeedWorld 1.0 Preview genera video con audio nativo y permite controlar por separado espacio, movimiento, cámara y eventos. Por ahora, solo para socios invitados.",
+    "en": "SeedWorld 1.0 Preview generates video with native audio and lets users separately control space, motion, camera and events. For now, invited partners only."
+   },
+   "body": {
+    "es": "El equipo ByteDance Seed lanzó el 29 de diciembre SeedWorld 1.0 Preview, un modelo de mundo que permite controlar por separado la disposición espacial, el movimiento de objetos, los puntos de vista de cámara y la lógica de eventos. Genera video con audio nativo —ambiente, diálogo y música—, simula gravedad, inercia y colisiones, y acepta control por teclado, ratón, lenguaje natural y trayectorias arrastradas en pantalla. ByteDance afirma que superó los mejores resultados publicados en cinco benchmarks de predicción física, física audiovisual, control de cámara, navegación interactiva y simulación de largo horizonte, con datos al 15 de diciembre. El acceso es solo para socios empresariales invitados, con lista de espera para el resto; no se publicaron precio, parámetros ni API pública. Una versión adaptada sirvió como simulador interactivo para optimizar políticas de robots mediante aprendizaje por refuerzo. ByteDance compite en modelos de mundo no solo como generadores de video, sino como entornos controlables para juegos, diseño, realidad aumentada y entrenamiento robótico.",
+    "en": "The ByteDance Seed team launched SeedWorld 1.0 Preview on December 29, a world model that lets users separately control spatial layout, object motion, camera viewpoints and event logic. It generates video with native audio — ambience, dialogue and music — simulates gravity, inertia and collisions, and accepts keyboard, mouse, natural-language and on-screen trajectory control. ByteDance says it beat the best published results on five benchmarks covering physical prediction, audiovisual physics, camera control, interactive navigation and long-horizon simulation, with data as of December 15. Access is limited to invited business partners, with a waitlist for everyone else; no price, parameter count or public API was disclosed. An adapted version served as an interactive simulator to optimize robot policies through reinforcement learning. ByteDance is competing in world models not just as video generators, but as controllable environments for games, design, augmented reality and robot training."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Baidu, Tencent, Alibaba y ByteDance cierran sus plataformas independientes de agentes",
+    "en": "Baidu, Tencent, Alibaba and ByteDance shut their standalone agent platforms"
+   },
+   "summary": {
+    "es": "La primera generación china de «constructoras de agentes» no encontró modelo de negocio: los agentes se integran ahora en oficina, nube y apps principales.",
+    "en": "China's first generation of 'agent builders' failed to find a business model: agents are now being folded into office software, cloud and flagship apps."
+   },
+   "body": {
+    "es": "Un recuento de 36Kr publicado el 29 de diciembre confirmó el cierre en cadena de las plataformas independientes chinas para crear agentes. Baidu Wenxin AgentBuilder dejará de operar el 31 de diciembre —agentes, complementos, flujos y bases de conocimiento dejarán de funcionar— y sus capacidades pasarán a la plataforma de humanos digitales. Tencent cerró Yuanqi el 9 de noviembre, con exportación de datos hasta el 9 de enero de 2027, y QClaw el 24 de diciembre. Alibaba Cloud cerrará JVS Claw en marzo de 2027 y ByteDance dejó de aceptar clientes nuevos en la edición empresarial de Coze. Según 36Kr, la primera generación no logró un modelo sólido por baja retención, productos parecidos e ingresos limitados. Las empresas no abandonan los agentes: los integran en software de oficina, nube y aplicaciones principales, donde ya tienen distribución y monetización.",
+    "en": "A 36Kr roundup published December 29 confirmed the chain shutdown of China's standalone agent-building platforms. Baidu Wenxin AgentBuilder will stop operating on December 31 — agents, plugins, workflows and knowledge bases will cease to function — with capabilities moving to its digital-human platform. Tencent closed Yuanqi on November 9, with data export until January 9, 2027, and QClaw on December 24. Alibaba Cloud will close JVS Claw in March 2027 and ByteDance stopped taking new customers for Coze's enterprise edition. According to 36Kr, the first generation failed to find a solid model due to low retention, lookalike products and limited revenue. The companies are not abandoning agents: they are folding them into office software, cloud and flagship apps, where distribution and monetization already exist."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Robbyant, de Ant Group, levanta 6.000 millones de yuanes para el «cerebro» de los robots",
+    "en": "Ant Group's Robbyant raises 6 billion yuan for robot 'brains'"
+   },
+   "summary": {
+    "es": "La Serie A, de unos US$840 millones y más de 20 inversores, financiará modelos fundacionales para IA incorporada reutilizables entre muchos cuerpos robóticos.",
+    "en": "The roughly $840 million Series A, with over 20 investors, will fund foundation models for embodied AI reusable across many robot bodies."
+   },
+   "body": {
+    "es": "Robbyant, la empresa de IA incorporada fundada por Ant Group en diciembre de 2024, anunció el 29 de diciembre una Serie A de 6.000 millones de yuanes, unos US$840 millones, con más de 20 inversores industriales y financieros. Ant Group volvió a invertir, junto a nombres como el fondo de IA de China Telecom, Inovance, Lens Technology, Shenzhen Capital Group, Legend Capital y el Beijing Robotics Fund; no se publicó valoración oficial. El capital se destinará a modelos fundacionales «nativos incorporados» y a acelerar despliegues comerciales. Su familia LingBot incluye percepción espacial, control visión-lenguaje-acción y un modelo de mundo, y ya trabaja con fabricantes e integradores en carga industrial, organización de cables, clasificación de paquetes y servicios. Es una de las mayores rondas chinas recientes en IA física y apuesta por una plataforma de inteligencia reutilizable entre muchos cuerpos, en vez de un solo humanoide.",
+    "en": "Robbyant, the embodied-AI company founded by Ant Group in December 2024, announced on December 29 a 6 billion yuan Series A, about $840 million, with more than 20 industrial and financial investors. Ant Group invested again, alongside names such as China Telecom's AI fund, Inovance, Lens Technology, Shenzhen Capital Group, Legend Capital and the Beijing Robotics Fund; no official valuation was disclosed. The capital will fund 'embodied-native' foundation models and accelerate commercial deployments. Its LingBot family includes spatial perception, vision-language-action control and a world model, and it already works with manufacturers and integrators on industrial loading, cable organization, package sorting and services. It is one of China's largest recent physical-AI rounds, betting on an intelligence platform reusable across many bodies rather than a single humanoid."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": {
+    "es": "Mistral AI revela una brecha en sus sandboxes Vibe y pide rotar credenciales",
+    "en": "Mistral AI discloses breach in its Vibe sandboxes, urges credential rotation"
+   },
+   "summary": {
+    "es": "Un tercero accedió a sandboxes de Vibe Code y Vibe Work creados el 3 y 4 de noviembre. Podrían haberse expuesto código, archivos y claves API.",
+    "en": "An intruder accessed Vibe Code and Vibe Work sandboxes created on November 3–4. Code, files and API keys may have been exposed."
+   },
+   "body": {
+    "es": "Mistral AI confirmó públicamente el 27 de diciembre, con amplia cobertura el 29, que un tercero no identificado accedió a un número limitado de sandboxes en la nube de Vibe Code y Vibe Work creados el 3 y 4 de noviembre de 2026. Podrían haberse expuesto código fuente de repositorios de GitHub conectados, archivos subidos, contenido e historial de sesiones y credenciales o claves API almacenadas. La empresa dijo que contuvo el acceso en horas, revocó las credenciales robadas y desmanteló los entornos afectados, y notificó a clientes desde el 24 de diciembre. No reveló cuántos clientes fueron afectados ni cómo entró el atacante. Es su segunda brecha divulgada en 2026, tras un incidente de cadena de suministro en mayo. El golpe llega justo cuando el principal laboratorio europeo vende agentes de código a empresas, y la demora de unas siete semanas entre intrusión y aviso plantea preguntas regulatorias en Europa.",
+    "en": "Mistral AI publicly confirmed on December 27, with wide coverage on December 29, that an unidentified third party accessed a limited number of Vibe Code and Vibe Work cloud sandboxes created on November 3–4, 2026. Source code from connected GitHub repositories, uploaded files, session content and history, and stored credentials or API keys may have been exposed. The company said it contained the access within hours, revoked stolen credentials and dismantled the affected environments, notifying customers from December 24. It did not disclose how many customers were affected or how the attacker got in. It is Mistral's second disclosed breach in 2026, after a supply-chain incident in May. The blow lands just as Europe's leading lab sells coding agents to enterprises, and the roughly seven-week gap between intrusion and notification raises regulatory questions in Europe."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "Italia abandona su candidatura a una gigafábrica europea de IA",
+    "en": "Italy drops its bid for a European AI gigafactory"
+   },
+   "summary": {
+    "es": "El consorcio italiano no presentará oferta antes del plazo del 30 de diciembre por dudas sobre la demanda, pese a ayudas de hasta €1.000 millones por sitio.",
+    "en": "The Italian consortium will not bid before the December 30 deadline over demand doubts, despite aid of up to €1 billion per site."
+   },
+   "body": {
+    "es": "Bloomberg informó el 29 de diciembre, citando a personas familiarizadas, que el consorcio italiano —con el gobierno, Telecom Italia (TIM) y Leonardo— no presentará oferta antes del plazo del 30 de diciembre para las grandes gigafábricas de IA de la Unión Europea. Cada sitio grande exige al menos 100.000 chips de IA y puede recibir hasta €1.000 millones de fondos europeos; la UE abrió en julio una licitación para hasta siete gigafábricas. Analistas de Intermonte estimaban la inversión italiana en €4.000–5.000 millones. TIM canceló una reunión de directorio prevista para revisar la oferta y los representantes declinaron comentar, sin confirmación oficial. Es una señal incómoda para la soberanía europea de cómputo: ni siquiera con subsidios aparece demanda privada suficiente para llenar capacidad gigante, mientras EE. UU. y China siguen concentrando infraestructura y clientes.",
+    "en": "Bloomberg reported on December 29, citing people familiar with the matter, that the Italian consortium — including the government, Telecom Italia (TIM) and Leonardo — will not submit a bid before the December 30 deadline for the European Union's large AI gigafactories. Each large site requires at least 100,000 AI chips and can receive up to €1 billion in EU funds; the EU opened a tender in July for up to seven gigafactories. Intermonte analysts estimated the Italian investment at €4–5 billion. TIM cancelled a board meeting planned to review the bid and representatives declined to comment, with no official confirmation. It is an uncomfortable signal for European compute sovereignty: even with subsidies, private demand to fill giant capacity is not materializing, while the U.S. and China keep concentrating infrastructure and customers."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "es": "El regulador británico advierte: no compartan claves bancarias con agentes de IA",
+    "en": "UK regulator warns: don't share bank credentials with AI agents"
+   },
+   "summary": {
+    "es": "Uno de cada ocho británicos dejaría que un agente invirtiera £100 sin aprobar cada operación. La FCA pide límites claros y nunca entregar contraseñas.",
+    "en": "One in eight Britons would let an agent invest £100 without approving each trade. The FCA urges clear limits and never handing over passwords."
+   },
+   "body": {
+    "es": "La Financial Conduct Authority (FCA) del Reino Unido publicó el 29 de diciembre una investigación con 667 adultos. Ante un escenario hipotético de invertir £100, uno de cada ocho —12%— dejaría que un agente de IA invirtiera sin aprobar cada operación: 8% dentro de límites fijados y 4% sin límites ni aprobación. Casi un tercio de los jóvenes de 18 a 24 años, 30%, ya usó un agente personal de IA, frente a 16% de todos los adultos. La FCA pidió nunca compartir contraseñas o datos de acceso bancario, fijar límites claros y verificar si el banco permite el acceso de agentes; HSBC figura entre los bancos británicos que prohibieron usar agentes para acceder a cuentas o hacer transacciones. El aviso marca el paso de los agentes desde asistentes informativos a actores con permiso sobre dinero real: el problema ya no es solo la alucinación, sino la autorización, la responsabilidad y la protección al consumidor.",
+    "en": "The UK Financial Conduct Authority (FCA) published research on December 29 covering 667 adults. In a hypothetical £100 investment scenario, one in eight — 12% — would let an AI agent invest without approving each trade: 8% within set limits and 4% with no limits or approval. Nearly a third of 18-to-24-year-olds, 30%, have already used a personal AI agent, versus 16% of all adults. The FCA urged people never to share passwords or bank login details, to set clear limits and to check whether their bank allows agent access; HSBC is among the British banks that have banned using agents to access accounts or make transactions. The warning marks agents' shift from information assistants to actors with permission over real money: the problem is no longer just hallucination, but authorization, liability and consumer protection."
+   }
+  }
+ ]
+}
