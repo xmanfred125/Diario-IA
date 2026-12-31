@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "sources": [
     {
       "name": "LMArena",
@@ -381,49 +381,49 @@
       {
         "model": "Gemini Helium (Xhigh)",
         "creator": "Google",
-        "score": 221,
+        "score": 218,
         "quality": 55
       },
       {
         "model": "Gemini Helium (High)",
         "creator": "Google",
-        "score": 215,
+        "score": 207,
         "quality": 50
       },
       {
         "model": "Gemini 4 Hydrogen (High)",
         "creator": "Google",
-        "score": 184,
+        "score": 193,
         "quality": 47
       },
       {
         "model": "Gemini 4 Hydrogen (Xhigh)",
         "creator": "Google",
-        "score": 183,
+        "score": 188,
         "quality": 51
       },
       {
         "model": "Gemini 4 Neon (Medium)",
         "creator": "Google",
-        "score": 121,
+        "score": 123,
         "quality": 51
-      },
-      {
-        "model": "Gemini 4 Neon (Xhigh)",
-        "creator": "Google",
-        "score": 120,
-        "quality": 59
       },
       {
         "model": "Gemini 4 Neon (High)",
         "creator": "Google",
-        "score": 120,
+        "score": 116,
         "quality": 57
+      },
+      {
+        "model": "Gemini 4 Neon (Xhigh)",
+        "creator": "Google",
+        "score": 105,
+        "quality": 59
       },
       {
         "model": "GPT-6.2 Sol (Max)",
         "creator": "OpenAI",
-        "score": 80,
+        "score": 81,
         "quality": 54
       },
       {
@@ -433,10 +433,10 @@
         "quality": 52
       },
       {
-        "model": "Gemini 4 Carbon (Medium)",
-        "creator": "Google",
+        "model": "GPT-6.2 Sol (Medium)",
+        "creator": "OpenAI",
         "score": 77,
-        "quality": 53
+        "quality": 48
       },
       {
         "model": "GPT-6.2 Sol (High)",
@@ -445,28 +445,28 @@
         "quality": 51
       },
       {
-        "model": "GPT-6.2 Sol (Medium)",
+        "model": "GPT-6.1 Terra (Max)",
         "creator": "OpenAI",
-        "score": 75,
-        "quality": 48
+        "score": 73,
+        "quality": 47
       },
       {
         "model": "Gemini 4 Carbon (High)",
         "creator": "Google",
-        "score": 75,
+        "score": 71,
         "quality": 55
       },
       {
         "model": "Gemini 4 Carbon (Low)",
         "creator": "Google",
-        "score": 75,
+        "score": 69,
         "quality": 50
       },
       {
-        "model": "GPT-6.1 Terra (Max)",
-        "creator": "OpenAI",
-        "score": 74,
-        "quality": 47
+        "model": "Gemini 4 Carbon (Medium)",
+        "creator": "Google",
+        "score": 68,
+        "quality": 53
       }
     ],
     "reliability": [
